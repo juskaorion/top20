@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T02:42:25.390Z",
+  "last_updated": "2026-12-01T09:55:33.807Z",
   "top_songs": [
     {
       "id": "1573702038200783009",
@@ -11,23 +11,23 @@
       "audio_url": "https://www.djorion.fi/top20//rank_1.mp3?v=1796006520538",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573702038200783009",
       "posted_at": "2026-11-21T14:10:03.877Z",
-      "web_thumbs": 6,
-      "web_plays": 14,
+      "web_thumbs": 7,
+      "web_plays": 16,
       "web_videos": 5,
       "stats": {
         "reactions": 1,
         "comments": 0,
-        "thumbs": 6,
-        "plays": 14,
+        "thumbs": 7,
+        "plays": 16,
         "videos": 5,
-        "raw_points": 627.5,
-        "penalty_base": 627.5,
-        "multiplier": 3.09,
+        "raw_points": 674,
+        "penalty_base": 674,
+        "multiplier": 3.25,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.8
       },
-      "previous_rank": 8,
-      "score": 971.8,
+      "previous_rank": 1,
+      "score": 943.5,
       "rank": 1
     },
     {
@@ -40,24 +40,53 @@
       "audio_url": "https://www.djorion.fi/top20//rank_2.mp3?v=1796006523173",
       "discord_url": "https://discord.com/channels/1174754304758907002/1404380880364900425/1576061786912727042",
       "posted_at": "2026-11-28T02:26:51.812Z",
-      "web_thumbs": 1,
-      "web_plays": 1,
+      "web_thumbs": 2,
+      "web_plays": 2,
       "web_videos": 1,
       "stats": {
-        "reactions": 4,
+        "reactions": 5,
+        "comments": 0,
+        "thumbs": 2,
+        "plays": 2,
+        "videos": 1,
+        "raw_points": 149.5,
+        "penalty_base": 149.5,
+        "multiplier": 1.5,
+        "is_newcomer": true,
+        "effective_age": 0.3
+      },
+      "previous_rank": 2,
+      "score": 943.2,
+      "rank": 2
+    },
+    {
+      "id": "1576681189752840224",
+      "song_title": "Anamaria Rusi - Never Gets Old (Jay's Remix)",
+      "author": "Anamaria Rusi",
+      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
+      "message_text": "Laitetaan tämäkin tänne. Yhteistyössä Anamaria Rusin kanssa tehty remix hänen biisistä.",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_3.mp3?v=1796118924523",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
+      "posted_at": "2026-11-29T19:28:08.957Z",
+      "web_thumbs": 1,
+      "web_plays": 2,
+      "web_videos": 0,
+      "stats": {
+        "reactions": 0,
         "comments": 0,
         "thumbs": 1,
-        "plays": 1,
-        "videos": 1,
-        "raw_points": 116,
-        "penalty_base": 116,
-        "multiplier": 1.39,
+        "plays": 2,
+        "videos": 0,
+        "raw_points": 46.5,
+        "penalty_base": 46.5,
+        "multiplier": 1.16,
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": 1,
-      "score": 916,
-      "rank": 2
+      "previous_rank": 7,
+      "score": 846.5,
+      "rank": 3
     },
     {
       "id": "spotify-1el5fRJGNqdZnpEcs1QQUO",
@@ -70,24 +99,24 @@
       "discord_url": "https://open.spotify.com/track/1el5fRJGNqdZnpEcs1QQUO",
       "posted_at": "2026-11-27T00:00:00.000Z",
       "web_thumbs": 0,
-      "web_plays": 1,
+      "web_plays": 2,
       "web_videos": 0,
       "positionBonus": 18,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 0,
-        "plays": 1,
+        "plays": 2,
         "videos": 0,
-        "raw_points": 20.5,
-        "penalty_base": 20.5,
-        "multiplier": 1.07,
+        "raw_points": 41,
+        "penalty_base": 41,
+        "multiplier": 1.14,
         "is_newcomer": true,
-        "effective_age": 0.1
+        "effective_age": 1.4
       },
       "previous_rank": 3,
-      "score": 836.9,
-      "rank": 3
+      "score": 837.3,
+      "rank": 4
     },
     {
       "id": "spotify-6q6qY1FXdQti6RUP55t5T5",
@@ -113,11 +142,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 0.1
+        "effective_age": 1.4
       },
-      "previous_rank": 2,
-      "score": 818.5,
-      "rank": 4
+      "previous_rank": 4,
+      "score": 800.9,
+      "rank": 5
     },
     {
       "id": "spotify-0wbzCTHYNxSKprZNv1opfV",
@@ -143,11 +172,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 0.1
+        "effective_age": 1.4
       },
-      "previous_rank": 4,
-      "score": 817.5,
-      "rank": 5
+      "previous_rank": 5,
+      "score": 799.9,
+      "rank": 6
     },
     {
       "id": "spotify-3ryWq7kHDbdcgx502JnyqB",
@@ -173,39 +202,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 0.1
+        "effective_age": 1.4
       },
-      "previous_rank": 5,
-      "score": 812.5,
-      "rank": 6
-    },
-    {
-      "id": "1576681189752840224",
-      "song_title": "Anamaria Rusi - Never Gets Old (Jay's Remix)",
-      "author": "Anamaria Rusi",
-      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
-      "message_text": "Laitetaan tämäkin tänne. Yhteistyössä Anamaria Rusin kanssa tehty remix hänen biisistä.",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_7.mp3?v=1796006525746",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
-      "posted_at": "2026-11-29T19:28:08.957Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 0
-      },
-      "previous_rank": null,
-      "score": 800,
+      "previous_rank": 6,
+      "score": 794.9,
       "rank": 7
     },
     {
@@ -231,10 +231,10 @@
         "penalty_base": 170,
         "multiplier": 1.57,
         "is_newcomer": false,
-        "effective_age": 8.3
+        "effective_age": 9.6
       },
-      "previous_rank": 7,
-      "score": 695.2,
+      "previous_rank": 8,
+      "score": 667.6,
       "rank": 8
     },
     {
@@ -260,10 +260,10 @@
         "penalty_base": 82,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 8.3
+        "effective_age": 9.6
       },
       "previous_rank": 9,
-      "score": 640.1,
+      "score": 617.7,
       "rank": 9
     },
     {
@@ -289,10 +289,10 @@
         "penalty_base": 28,
         "multiplier": 1.09,
         "is_newcomer": false,
-        "effective_age": 7.2
+        "effective_age": 8.5
       },
-      "previous_rank": 6,
-      "score": 622.1,
+      "previous_rank": 10,
+      "score": 602.9,
       "rank": 10
     },
     {
@@ -319,40 +319,11 @@
         "penalty_base": 80.5,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.4
       },
-      "previous_rank": 13,
-      "score": 620.3,
+      "previous_rank": 11,
+      "score": 598.1,
       "rank": 11
-    },
-    {
-      "id": "1571976447281598608",
-      "song_title": "HIM - Join Me In Death (Twin Cities Remix)",
-      "author": "HIM",
-      "author_avatar": "https://cdn.discordapp.com/avatars/1491492786627936368/5445ffd7ffb201a98393cbdf684ea4b1.webp?size=128",
-      "message_text": "Viimeinkin sain aikaiseksi palata tohon edelliseen skaba raitaan. Tässäpä siis jakoon eräänlainen tulkinta Join Me in Death kappaleesta 🙂",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_12.mp3?v=1796006534976",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1571976447281598608",
-      "posted_at": "2026-11-16T19:53:10.942Z",
-      "web_thumbs": 3,
-      "web_plays": 10,
-      "web_videos": 0,
-      "stats": {
-        "reactions": 2,
-        "comments": 0,
-        "thumbs": 3,
-        "plays": 10,
-        "videos": 0,
-        "raw_points": 236.5,
-        "penalty_base": 236.5,
-        "multiplier": 1.79,
-        "is_newcomer": false,
-        "effective_age": 13.3
-      },
-      "previous_rank": 14,
-      "score": 615.8,
-      "rank": 12
     },
     {
       "id": "1573798577975857365",
@@ -361,7 +332,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "tosta. vielä 2kpl, erittäin vanhaa edittiä jota ei oo ikinä tullu jaettuu, vanhempaa  funk edittiä, tehty Winning Teamstäkin tutunu Iskun:n kanssa. jos jollain käyttöä vaikka alkuiltaan. tb 2016 tai jotain... 😄",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_13.mp3?v=1796006537607",
+      "audio_url": "https://www.djorion.fi/top20//rank_12.mp3?v=1796118927148",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573798577975857365",
       "posted_at": "2026-11-21T20:33:40.753Z",
       "web_thumbs": 0,
@@ -377,10 +348,39 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 8.3
+        "effective_age": 9.6
       },
-      "previous_rank": 10,
-      "score": 614.3,
+      "previous_rank": 13,
+      "score": 594.4,
+      "rank": 12
+    },
+    {
+      "id": "1571976447281598608",
+      "song_title": "HIM - Join Me In Death (Twin Cities Remix)",
+      "author": "HIM",
+      "author_avatar": "https://cdn.discordapp.com/avatars/1491492786627936368/5445ffd7ffb201a98393cbdf684ea4b1.webp?size=128",
+      "message_text": "Viimeinkin sain aikaiseksi palata tohon edelliseen skaba raitaan. Tässäpä siis jakoon eräänlainen tulkinta Join Me in Death kappaleesta 🙂",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_13.mp3?v=1796118931405",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1571976447281598608",
+      "posted_at": "2026-11-16T19:53:10.942Z",
+      "web_thumbs": 3,
+      "web_plays": 11,
+      "web_videos": 0,
+      "stats": {
+        "reactions": 2,
+        "comments": 0,
+        "thumbs": 3,
+        "plays": 11,
+        "videos": 0,
+        "raw_points": 257,
+        "penalty_base": 257,
+        "multiplier": 1.86,
+        "is_newcomer": false,
+        "effective_age": 14.6
+      },
+      "previous_rank": 12,
+      "score": 591.4,
       "rank": 13
     },
     {
@@ -407,10 +407,10 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.4
       },
-      "previous_rank": 11,
-      "score": 602.8,
+      "previous_rank": 14,
+      "score": 582.9,
       "rank": 14
     },
     {
@@ -437,10 +437,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.4
       },
-      "previous_rank": 12,
-      "score": 590.7,
+      "previous_rank": 15,
+      "score": 571.9,
       "rank": 15
     },
     {
@@ -466,10 +466,10 @@
         "penalty_base": 110,
         "multiplier": 1.37,
         "is_newcomer": false,
-        "effective_age": 13.6
+        "effective_age": 14.9
       },
-      "previous_rank": 15,
-      "score": 559.5,
+      "previous_rank": 16,
+      "score": 535.5,
       "rank": 16
     },
     {
@@ -496,41 +496,11 @@
         "penalty_base": 323,
         "multiplier": 2.08,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 21,
-      "score": 552.3,
+      "previous_rank": 17,
+      "score": 515.8,
       "rank": 17
-    },
-    {
-      "id": "spotify-3xyjVrsjlEF9OHRSbJGiCp",
-      "song_title": "Buru - Shockabuku",
-      "author": "Buru",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730b9ff32a1206b68ffe991163",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3xyjVrsjlEF9OHRSbJGiCp",
-      "discord_url": "https://open.spotify.com/track/3xyjVrsjlEF9OHRSbJGiCp",
-      "posted_at": "2026-11-12T00:00:00.000Z",
-      "web_thumbs": 1,
-      "web_plays": 8,
-      "web_videos": 1,
-      "positionBonus": 7,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 1,
-        "plays": 8,
-        "videos": 1,
-        "raw_points": 235,
-        "penalty_base": 235,
-        "multiplier": 1.78,
-        "is_newcomer": false,
-        "effective_age": 18.1
-      },
-      "previous_rank": 28,
-      "score": 505.9,
-      "rank": 18
     },
     {
       "id": "spotify-7axRp1xkBxih1D2MwJQdQ7",
@@ -556,11 +526,11 @@
         "penalty_base": 94.5,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 16,
-      "score": 505.7,
-      "rank": 19
+      "previous_rank": 19,
+      "score": 482.6,
+      "rank": 18
     },
     {
       "id": "spotify-2qTOEF1FGF5AXkIglBhNby",
@@ -586,10 +556,40 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 17,
-      "score": 502.4,
+      "previous_rank": 20,
+      "score": 479.4,
+      "rank": 19
+    },
+    {
+      "id": "spotify-3xyjVrsjlEF9OHRSbJGiCp",
+      "song_title": "Buru - Shockabuku",
+      "author": "Buru",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730b9ff32a1206b68ffe991163",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3xyjVrsjlEF9OHRSbJGiCp",
+      "discord_url": "https://open.spotify.com/track/3xyjVrsjlEF9OHRSbJGiCp",
+      "posted_at": "2026-11-12T00:00:00.000Z",
+      "web_thumbs": 1,
+      "web_plays": 9,
+      "web_videos": 1,
+      "positionBonus": 7,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 1,
+        "plays": 9,
+        "videos": 1,
+        "raw_points": 255.5,
+        "penalty_base": 255.5,
+        "multiplier": 1.85,
+        "is_newcomer": false,
+        "effective_age": 19.4
+      },
+      "previous_rank": 18,
+      "score": 477.2,
       "rank": 20
     },
     {
@@ -616,10 +616,10 @@
         "penalty_base": 83.5,
         "multiplier": 1.28,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 24,
-      "score": 496.2,
+      "previous_rank": 21,
+      "score": 473.7,
       "rank": 21
     },
     {
@@ -646,10 +646,10 @@
         "penalty_base": 64.5,
         "multiplier": 1.22,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 25,
-      "score": 489.8,
+      "previous_rank": 22,
+      "score": 468.5,
       "rank": 22
     },
     {
@@ -676,10 +676,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 20,
-      "score": 483.7,
+      "previous_rank": 23,
+      "score": 464.9,
       "rank": 23
     },
     {
@@ -706,10 +706,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 19,
-      "score": 480,
+      "previous_rank": 24,
+      "score": 462.4,
       "rank": 24
     },
     {
@@ -736,41 +736,11 @@
         "penalty_base": 33,
         "multiplier": 1.11,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 23,
-      "score": 479.6,
+      "previous_rank": 25,
+      "score": 460.1,
       "rank": 25
-    },
-    {
-      "id": "spotify-61cOVFl7i4mr95AHAnQQWv",
-      "song_title": "Kitkatone - Juankosken Mannekiini",
-      "author": "Kitkatone",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730b9ff32a1206b68ffe991163",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/61cOVFl7i4mr95AHAnQQWv",
-      "discord_url": "https://open.spotify.com/track/61cOVFl7i4mr95AHAnQQWv",
-      "posted_at": "2026-11-12T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 3,
-      "web_videos": 0,
-      "positionBonus": 11,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 3,
-        "videos": 0,
-        "raw_points": 61.5,
-        "penalty_base": 61.5,
-        "multiplier": 1.21,
-        "is_newcomer": false,
-        "effective_age": 18.1
-      },
-      "previous_rank": 18,
-      "score": 477.9,
-      "rank": 26
     },
     {
       "id": "spotify-2JXREouG5J7OoPYXyKrtab",
@@ -796,11 +766,71 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.4
       },
-      "previous_rank": 22,
-      "score": 477.7,
+      "previous_rank": 27,
+      "score": 458.9,
+      "rank": 26
+    },
+    {
+      "id": "spotify-61cOVFl7i4mr95AHAnQQWv",
+      "song_title": "Kitkatone - Juankosken Mannekiini",
+      "author": "Kitkatone",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730b9ff32a1206b68ffe991163",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/61cOVFl7i4mr95AHAnQQWv",
+      "discord_url": "https://open.spotify.com/track/61cOVFl7i4mr95AHAnQQWv",
+      "posted_at": "2026-11-12T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 3,
+      "web_videos": 0,
+      "positionBonus": 11,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 3,
+        "videos": 0,
+        "raw_points": 61.5,
+        "penalty_base": 61.5,
+        "multiplier": 1.21,
+        "is_newcomer": false,
+        "effective_age": 19.4
+      },
+      "previous_rank": 26,
+      "score": 456.7,
       "rank": 27
+    },
+    {
+      "id": "spotify-6h4BoWrcE2S5qNjnEDLMqh",
+      "song_title": "ODJ Pirkka - Korento",
+      "author": "ODJ Pirkka",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730b9ff32a1206b68ffe991163",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6h4BoWrcE2S5qNjnEDLMqh",
+      "discord_url": "https://open.spotify.com/track/6h4BoWrcE2S5qNjnEDLMqh",
+      "posted_at": "2026-11-12T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 2,
+      "web_videos": 0,
+      "positionBonus": 8,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 2,
+        "videos": 0,
+        "raw_points": 41,
+        "penalty_base": 41,
+        "multiplier": 1.14,
+        "is_newcomer": false,
+        "effective_age": 19.4
+      },
+      "previous_rank": 29,
+      "score": 451.1,
+      "rank": 28
     },
     {
       "id": "1569899908851306606",
@@ -809,7 +839,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/268380722534809601/1a859960cf3e68581824dadb760d5f48.webp?size=128",
       "message_text": "Jatketaan sitten smurffiteemalla 😆 (1:49 tulee vaihdos)",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_28.mp3?v=1796006543002",
+      "audio_url": "https://www.djorion.fi/top20//rank_29.mp3?v=1796118933806",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1569899908851306606",
       "posted_at": "2026-11-11T02:21:45.600Z",
       "web_thumbs": 1,
@@ -825,40 +855,10 @@
         "penalty_base": 233,
         "multiplier": 1.78,
         "is_newcomer": false,
-        "effective_age": 19
+        "effective_age": 20.3
       },
-      "previous_rank": 29,
-      "score": 476.9,
-      "rank": 28
-    },
-    {
-      "id": "spotify-6h4BoWrcE2S5qNjnEDLMqh",
-      "song_title": "ODJ Pirkka - Korento",
-      "author": "ODJ Pirkka",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730b9ff32a1206b68ffe991163",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6h4BoWrcE2S5qNjnEDLMqh",
-      "discord_url": "https://open.spotify.com/track/6h4BoWrcE2S5qNjnEDLMqh",
-      "posted_at": "2026-11-12T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 1,
-      "web_videos": 0,
-      "positionBonus": 8,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 1,
-        "videos": 0,
-        "raw_points": 20.5,
-        "penalty_base": 20.5,
-        "multiplier": 1.07,
-        "is_newcomer": false,
-        "effective_age": 18.1
-      },
-      "previous_rank": 26,
-      "score": 467.3,
+      "previous_rank": 28,
+      "score": 445.7,
       "rank": 29
     },
     {
@@ -884,10 +884,10 @@
         "penalty_base": 1128,
         "multiplier": 4.76,
         "is_newcomer": false,
-        "effective_age": 19.5
+        "effective_age": 20.8
       },
-      "previous_rank": 27,
-      "score": 458.4,
+      "previous_rank": 30,
+      "score": 374.8,
       "rank": 30
     }
   ]
