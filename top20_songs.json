@@ -1,35 +1,6 @@
 {
-  "last_updated": "2026-12-06T02:18:46.474Z",
+  "last_updated": "2026-12-07T02:30:21.491Z",
   "top_songs": [
-    {
-      "id": "1576681189752840224",
-      "song_title": "Anamaria Rusi - Never Gets Old (Jay's Remix)",
-      "author": "Anamaria Rusi",
-      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
-      "message_text": "Laitetaan tämäkin tänne. Yhteistyössä Anamaria Rusin kanssa tehty remix hänen biisistä.",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_1.mp3?v=1796331554933",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
-      "posted_at": "2026-11-29T19:28:08.957Z",
-      "web_thumbs": 7,
-      "web_plays": 15,
-      "web_videos": 1,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 7,
-        "plays": 15,
-        "videos": 1,
-        "raw_points": 406,
-        "penalty_base": 406,
-        "multiplier": 2.35,
-        "is_newcomer": true,
-        "effective_age": 6.3
-      },
-      "previous_rank": 1,
-      "score": 1006.3,
-      "rank": 1
-    },
     {
       "id": "1578085094780837968",
       "song_title": "Isac Elliot & Mikael Gabriel - Lucky Me (JULTZ Remix)",
@@ -37,7 +8,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/622449303046062086/023363849969081fe357802155fa0c52.webp?size=128",
       "message_text": "",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_2.mp3?v=1796523506447",
+      "audio_url": "https://www.djorion.fi/top20//rank_1.mp3?v=1796610611715",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578085094780837968",
       "posted_at": "2026-12-03T16:26:45.999Z",
       "web_thumbs": 0,
@@ -53,41 +24,40 @@
         "penalty_base": 112,
         "multiplier": 1.37,
         "is_newcomer": true,
-        "effective_age": 0
+        "effective_age": 0.4
       },
-      "previous_rank": 3,
-      "score": 912,
-      "rank": 2
+      "previous_rank": 2,
+      "score": 904.2,
+      "rank": 1
     },
     {
-      "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
-      "song_title": "VTRAC - Anthelion",
-      "author": "VTRAC",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273fdb39e2ba6becc4284b41c2c",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
-      "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
-      "posted_at": "2026-11-28T00:00:00.000Z",
-      "web_thumbs": 18,
-      "web_plays": 5,
-      "web_videos": 2,
-      "positionBonus": 14,
+      "id": "1576681189752840224",
+      "song_title": "Anamaria Rusi - Never Gets Old (Jay's Remix)",
+      "author": "Anamaria Rusi",
+      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
+      "message_text": "Laitetaan tämäkin tänne. Yhteistyössä Anamaria Rusin kanssa tehty remix hänen biisistä.",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_2.mp3?v=1796610614056",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
+      "posted_at": "2026-11-29T19:28:08.957Z",
+      "web_thumbs": 7,
+      "web_plays": 16,
+      "web_videos": 1,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 18,
-        "plays": 5,
-        "videos": 2,
-        "raw_points": 396.6,
-        "penalty_base": 420.5,
-        "multiplier": 2.4,
+        "thumbs": 7,
+        "plays": 16,
+        "videos": 1,
+        "raw_points": 426.5,
+        "penalty_base": 426.5,
+        "multiplier": 2.42,
         "is_newcomer": false,
-        "effective_age": 8.1
+        "effective_age": 7.3
       },
-      "previous_rank": 2,
-      "score": 848.2,
-      "rank": 3
+      "previous_rank": 1,
+      "score": 888.1,
+      "rank": 2
     },
     {
       "id": "spotify-3J8tu7yCDoa3T23PWqpqCK",
@@ -102,7 +72,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 17,
+      "positionBonus": 19,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -113,11 +83,11 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": true,
-        "effective_age": 0
+        "effective_age": 0.1
       },
-      "previous_rank": 6,
-      "score": 837.5,
-      "rank": 4
+      "previous_rank": 4,
+      "score": 838,
+      "rank": 3
     },
     {
       "id": "1578330591932448949",
@@ -126,7 +96,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/193373550533541898/a775e420d662e76d1118867e030d4893.webp?size=128",
       "message_text": "Tuli kaiveltua vanhoja juttuja mitä tehny ja tuli vastaan vähän raffimpaa kamaa 😅 Mietin jos joku haluu pistää pyörimään ja nojata pikkasen GTA haippiin nii tässä on mun yhteen toiseen battleen tekemä San Andreas themen flippaus 🤣 on aika karhee ja viimeistelemätön mutta potkii ainaki",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_5.mp3?v=1796439232090",
+      "audio_url": "https://www.djorion.fi/top20//rank_4.mp3?v=1796610616417",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578330591932448949",
       "posted_at": "2026-12-04T08:42:17.081Z",
       "web_thumbs": 0,
@@ -146,6 +116,36 @@
       },
       "previous_rank": 5,
       "score": 830,
+      "rank": 4
+    },
+    {
+      "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
+      "song_title": "DJ Sofa - Ten Ton Heavy",
+      "author": "DJ Sofa",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
+      "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 1,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 20,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 1,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 11,
+        "penalty_base": 11,
+        "multiplier": 1.04,
+        "is_newcomer": true,
+        "effective_age": 0.1
+      },
+      "previous_rank": 8,
+      "score": 829.5,
       "rank": 5
     },
     {
@@ -172,10 +172,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 0
+        "effective_age": 0.1
       },
-      "previous_rank": null,
-      "score": 820,
+      "previous_rank": 6,
+      "score": 818.6,
       "rank": 6
     },
     {
@@ -188,84 +188,55 @@
       "audio_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
       "discord_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
       "posted_at": "2026-12-03T00:00:00.000Z",
-      "web_thumbs": 0,
+      "web_thumbs": 1,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 18,
+      "positionBonus": 17,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 0,
+        "thumbs": 1,
         "plays": 0,
         "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
+        "raw_points": 11,
+        "penalty_base": 11,
+        "multiplier": 1.04,
         "is_newcomer": true,
-        "effective_age": 0.1
+        "effective_age": 1.1
       },
       "previous_rank": 7,
-      "score": 816.7,
+      "score": 812.5,
       "rank": 7
     },
     {
-      "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
-      "song_title": "DJ Sofa - Ten Ton Heavy",
-      "author": "DJ Sofa",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
+      "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
+      "song_title": "VTRAC - Anthelion",
+      "author": "VTRAC",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273fdb39e2ba6becc4284b41c2c",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 16,
+      "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
+      "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
+      "posted_at": "2026-11-28T00:00:00.000Z",
+      "web_thumbs": 20,
+      "web_plays": 5,
+      "web_videos": 2,
+      "positionBonus": 13,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 0
-      },
-      "previous_rank": 8,
-      "score": 816,
-      "rank": 8
-    },
-    {
-      "id": "1573702038200783009",
-      "song_title": "Jay - It's Gonna Be Personal",
-      "author": "Jay",
-      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
-      "message_text": "Uutta pianoo!",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_9.mp3?v=1796523508726",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573702038200783009",
-      "posted_at": "2026-11-21T14:10:03.877Z",
-      "web_thumbs": 8,
-      "web_plays": 24,
-      "web_videos": 5,
-      "stats": {
-        "reactions": 1,
-        "comments": 0,
-        "thumbs": 8,
-        "plays": 24,
-        "videos": 5,
-        "raw_points": 843.5,
-        "penalty_base": 843.5,
-        "multiplier": 3.81,
+        "thumbs": 20,
+        "plays": 5,
+        "videos": 2,
+        "raw_points": 399.3,
+        "penalty_base": 442.5,
+        "multiplier": 2.48,
         "is_newcomer": false,
-        "effective_age": 14.5
+        "effective_age": 9.1
       },
-      "previous_rank": 4,
-      "score": 797.1,
-      "rank": 9
+      "previous_rank": 3,
+      "score": 808.1,
+      "rank": 8
     },
     {
       "id": "1576061786912727042",
@@ -274,7 +245,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/296652804909694976/7052809f8d17a18aba964856c2330ff7.webp?size=128",
       "message_text": "Siitä jakoon uutta kovempaa teknoo",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_10.mp3?v=1796523510957",
+      "audio_url": "https://www.djorion.fi/top20//rank_9.mp3?v=1796610618881",
       "discord_url": "https://discord.com/channels/1174754304758907002/1404380880364900425/1576061786912727042",
       "posted_at": "2026-11-28T02:26:51.812Z",
       "web_thumbs": 2,
@@ -290,10 +261,39 @@
         "penalty_base": 293,
         "multiplier": 1.98,
         "is_newcomer": false,
-        "effective_age": 8
+        "effective_age": 9
+      },
+      "previous_rank": 10,
+      "score": 752.8,
+      "rank": 9
+    },
+    {
+      "id": "1573702038200783009",
+      "song_title": "Jay - It's Gonna Be Personal",
+      "author": "Jay",
+      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
+      "message_text": "Uutta pianoo!",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_10.mp3?v=1796610621490",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573702038200783009",
+      "posted_at": "2026-11-21T14:10:03.877Z",
+      "web_thumbs": 8,
+      "web_plays": 24,
+      "web_videos": 5,
+      "stats": {
+        "reactions": 1,
+        "comments": 0,
+        "thumbs": 8,
+        "plays": 24,
+        "videos": 5,
+        "raw_points": 843.5,
+        "penalty_base": 843.5,
+        "multiplier": 3.81,
+        "is_newcomer": false,
+        "effective_age": 15.5
       },
       "previous_rank": 9,
-      "score": 779.7,
+      "score": 745.2,
       "rank": 10
     },
     {
@@ -306,24 +306,24 @@
       "audio_url": "https://open.spotify.com/track/1tbrnbkKNCy1ba6A6icUpv",
       "discord_url": "https://open.spotify.com/track/1tbrnbkKNCy1ba6A6icUpv",
       "posted_at": "2026-11-30T00:00:00.000Z",
-      "web_thumbs": 1,
+      "web_thumbs": 2,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 19,
+      "positionBonus": 16,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 1,
+        "thumbs": 2,
         "plays": 0,
         "videos": 0,
-        "raw_points": 11,
-        "penalty_base": 11,
-        "multiplier": 1.04,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "raw_points": 22,
+        "penalty_base": 22,
+        "multiplier": 1.07,
+        "is_newcomer": false,
+        "effective_age": 7.1
       },
-      "previous_rank": 10,
-      "score": 744.7,
+      "previous_rank": 11,
+      "score": 635.1,
       "rank": 11
     },
     {
@@ -336,25 +336,55 @@
       "audio_url": "https://open.spotify.com/track/1el5fRJGNqdZnpEcs1QQUO",
       "discord_url": "https://open.spotify.com/track/1el5fRJGNqdZnpEcs1QQUO",
       "posted_at": "2026-11-27T00:00:00.000Z",
-      "web_thumbs": 0,
+      "web_thumbs": 1,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 15,
+      "positionBonus": 11,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 0,
+        "thumbs": 1,
         "plays": 3,
         "videos": 0,
-        "raw_points": 61.5,
-        "penalty_base": 61.5,
-        "multiplier": 1.21,
+        "raw_points": 72.5,
+        "penalty_base": 72.5,
+        "multiplier": 1.24,
         "is_newcomer": false,
-        "effective_age": 9.1
+        "effective_age": 10.1
       },
-      "previous_rank": 11,
-      "score": 628.5,
+      "previous_rank": 12,
+      "score": 614.1,
       "rank": 12
+    },
+    {
+      "id": "spotify-6q6qY1FXdQti6RUP55t5T5",
+      "song_title": "Howlan - right back",
+      "author": "Howlan",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2734ef3867c8b93c03bdb89c8ec",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6q6qY1FXdQti6RUP55t5T5",
+      "discord_url": "https://open.spotify.com/track/6q6qY1FXdQti6RUP55t5T5",
+      "posted_at": "2026-11-27T00:00:00.000Z",
+      "web_thumbs": 1,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 18,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 1,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 11,
+        "penalty_base": 11,
+        "multiplier": 1.04,
+        "is_newcomer": false,
+        "effective_age": 10.1
+      },
+      "previous_rank": 15,
+      "score": 587.6,
+      "rank": 13
     },
     {
       "id": "spotify-3ryWq7kHDbdcgx502JnyqB",
@@ -369,7 +399,7 @@
       "web_thumbs": 1,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 12,
+      "positionBonus": 15,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -380,71 +410,11 @@
         "penalty_base": 11,
         "multiplier": 1.04,
         "is_newcomer": false,
-        "effective_age": 9.1
+        "effective_age": 10.1
       },
-      "previous_rank": 12,
-      "score": 595.7,
-      "rank": 13
-    },
-    {
-      "id": "spotify-6F7ZvGWENeoMfkZjbF2IuS",
-      "song_title": "ODJ Pirkka - Ninja Tune",
-      "author": "ODJ Pirkka",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273f5bb15164d9abfe6f8f6eaaf",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6F7ZvGWENeoMfkZjbF2IuS",
-      "discord_url": "https://open.spotify.com/track/6F7ZvGWENeoMfkZjbF2IuS",
-      "posted_at": "2026-11-27T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 13,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 9.1
-      },
-      "previous_rank": 16,
-      "score": 590.2,
+      "previous_rank": 13,
+      "score": 584.6,
       "rank": 14
-    },
-    {
-      "id": "spotify-6q6qY1FXdQti6RUP55t5T5",
-      "song_title": "Howlan - right back",
-      "author": "Howlan",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2734ef3867c8b93c03bdb89c8ec",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6q6qY1FXdQti6RUP55t5T5",
-      "discord_url": "https://open.spotify.com/track/6q6qY1FXdQti6RUP55t5T5",
-      "posted_at": "2026-11-27T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 10,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 9.1
-      },
-      "previous_rank": 14,
-      "score": 587.2,
-      "rank": 15
     },
     {
       "id": "spotify-0wbzCTHYNxSKprZNv1opfV",
@@ -459,7 +429,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 9,
+      "positionBonus": 14,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -470,10 +440,40 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 9.1
+        "effective_age": 10.1
       },
-      "previous_rank": 15,
-      "score": 586.2,
+      "previous_rank": 16,
+      "score": 577.6,
+      "rank": 15
+    },
+    {
+      "id": "spotify-6F7ZvGWENeoMfkZjbF2IuS",
+      "song_title": "ODJ Pirkka - Ninja Tune",
+      "author": "ODJ Pirkka",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273f5bb15164d9abfe6f8f6eaaf",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6F7ZvGWENeoMfkZjbF2IuS",
+      "discord_url": "https://open.spotify.com/track/6F7ZvGWENeoMfkZjbF2IuS",
+      "posted_at": "2026-11-27T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 12,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 10.1
+      },
+      "previous_rank": 14,
+      "score": 575.6,
       "rank": 16
     },
     {
@@ -499,10 +499,10 @@
         "penalty_base": 211,
         "multiplier": 1.7,
         "is_newcomer": false,
-        "effective_age": 14.3
+        "effective_age": 15.3
       },
-      "previous_rank": 13,
-      "score": 583.3,
+      "previous_rank": 17,
+      "score": 560.1,
       "rank": 17
     },
     {
@@ -528,10 +528,10 @@
         "penalty_base": 102.5,
         "multiplier": 1.34,
         "is_newcomer": false,
-        "effective_age": 14.2
+        "effective_age": 15.2
       },
-      "previous_rank": 17,
-      "score": 544.6,
+      "previous_rank": 18,
+      "score": 526.3,
       "rank": 18
     },
     {
@@ -557,10 +557,10 @@
         "penalty_base": 28,
         "multiplier": 1.09,
         "is_newcomer": false,
-        "effective_age": 13.2
+        "effective_age": 14.2
       },
-      "previous_rank": 18,
-      "score": 533.8,
+      "previous_rank": 19,
+      "score": 518.9,
       "rank": 19
     },
     {
@@ -586,10 +586,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 14.2
+        "effective_age": 15.2
       },
-      "previous_rank": 19,
-      "score": 529.9,
+      "previous_rank": 20,
+      "score": 513.5,
       "rank": 20
     },
     {
@@ -616,41 +616,11 @@
         "penalty_base": 80.5,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 16.1
+        "effective_age": 17.1
       },
-      "previous_rank": 20,
-      "score": 512.9,
+      "previous_rank": 21,
+      "score": 495.6,
       "rank": 21
-    },
-    {
-      "id": "spotify-6c9huBMu3DDO2i7aSSz6Oj",
-      "song_title": "Knife Girl - avain",
-      "author": "Knife Girl",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273795dd80d44a398bfdd8865aa",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6c9huBMu3DDO2i7aSSz6Oj",
-      "discord_url": "https://open.spotify.com/track/6c9huBMu3DDO2i7aSSz6Oj",
-      "posted_at": "2026-11-20T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 3,
-      "web_videos": 0,
-      "positionBonus": 11,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 3,
-        "videos": 0,
-        "raw_points": 61.5,
-        "penalty_base": 61.5,
-        "multiplier": 1.21,
-        "is_newcomer": false,
-        "effective_age": 16.1
-      },
-      "previous_rank": 22,
-      "score": 510.7,
-      "rank": 22
     },
     {
       "id": "spotify-2rvdWfMRdIDlKg7QS4BY8t",
@@ -665,7 +635,7 @@
       "web_thumbs": 0,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 7,
+      "positionBonus": 10,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -676,10 +646,40 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 16.1
+        "effective_age": 17.1
       },
-      "previous_rank": 21,
-      "score": 506.7,
+      "previous_rank": 23,
+      "score": 493.3,
+      "rank": 22
+    },
+    {
+      "id": "spotify-6c9huBMu3DDO2i7aSSz6Oj",
+      "song_title": "Knife Girl - avain",
+      "author": "Knife Girl",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273795dd80d44a398bfdd8865aa",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6c9huBMu3DDO2i7aSSz6Oj",
+      "discord_url": "https://open.spotify.com/track/6c9huBMu3DDO2i7aSSz6Oj",
+      "posted_at": "2026-11-20T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 3,
+      "web_videos": 0,
+      "positionBonus": 9,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 3,
+        "videos": 0,
+        "raw_points": 61.5,
+        "penalty_base": 61.5,
+        "multiplier": 1.21,
+        "is_newcomer": false,
+        "effective_age": 17.1
+      },
+      "previous_rank": 22,
+      "score": 492.3,
       "rank": 23
     },
     {
@@ -705,10 +705,10 @@
         "penalty_base": 324,
         "multiplier": 2.08,
         "is_newcomer": false,
-        "effective_age": 19.3
+        "effective_age": 20.3
       },
-      "previous_rank": 23,
-      "score": 483,
+      "previous_rank": 24,
+      "score": 454.7,
       "rank": 24
     },
     {
@@ -734,10 +734,10 @@
         "penalty_base": 130.5,
         "multiplier": 1.44,
         "is_newcomer": false,
-        "effective_age": 19.6
+        "effective_age": 20.6
       },
-      "previous_rank": 24,
-      "score": 451.6,
+      "previous_rank": 25,
+      "score": 432,
       "rank": 25
     },
     {
@@ -764,10 +764,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 23.1
+        "effective_age": 24.1
       },
-      "previous_rank": 27,
-      "score": 393.4,
+      "previous_rank": 26,
+      "score": 378.9,
       "rank": 26
     },
     {
@@ -783,7 +783,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 4,
+      "positionBonus": 6,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -794,71 +794,41 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 23.1
+        "effective_age": 24.1
       },
-      "previous_rank": 30,
-      "score": 391.4,
+      "previous_rank": 27,
+      "score": 378.9,
       "rank": 27
     },
     {
-      "id": "spotify-2JXREouG5J7OoPYXyKrtab",
-      "song_title": "Audrum - Chemical",
-      "author": "Audrum",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27388f055c9576caf72e6adb31a",
+      "id": "spotify-0IzpZMYhAFmCidYMuQeLxw",
+      "song_title": "Telm & Wilson - Lose your mind",
+      "author": "Telm & Wilson",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731297948cacceadab78d74ab5",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/2JXREouG5J7OoPYXyKrtab",
-      "discord_url": "https://open.spotify.com/track/2JXREouG5J7OoPYXyKrtab",
-      "posted_at": "2026-11-13T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 1,
-      "web_videos": 1,
-      "positionBonus": 5,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 1,
-        "videos": 1,
-        "raw_points": 80.5,
-        "penalty_base": 80.5,
-        "multiplier": 1.27,
-        "is_newcomer": false,
-        "effective_age": 23.1
-      },
-      "previous_rank": 29,
-      "score": 390,
-      "rank": 28
-    },
-    {
-      "id": "spotify-7axRp1xkBxih1D2MwJQdQ7",
-      "song_title": "Winter Games - Pon De River",
-      "author": "Winter Games",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2733f25aa0dc60aa74f7123babf",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/7axRp1xkBxih1D2MwJQdQ7",
-      "discord_url": "https://open.spotify.com/track/7axRp1xkBxih1D2MwJQdQ7",
+      "audio_url": "https://open.spotify.com/track/0IzpZMYhAFmCidYMuQeLxw",
+      "discord_url": "https://open.spotify.com/track/0IzpZMYhAFmCidYMuQeLxw",
       "posted_at": "2026-11-13T00:00:00.000Z",
       "web_thumbs": 3,
-      "web_plays": 4,
+      "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 4,
+      "positionBonus": 3,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 3,
-        "plays": 4,
+        "plays": 0,
         "videos": 0,
-        "raw_points": 115,
-        "penalty_base": 115,
-        "multiplier": 1.38,
+        "raw_points": 33,
+        "penalty_base": 33,
+        "multiplier": 1.11,
         "is_newcomer": false,
-        "effective_age": 23.1
+        "effective_age": 24.1
       },
-      "previous_rank": 26,
-      "score": 387.7,
-      "rank": 29
+      "previous_rank": null,
+      "score": 374.8,
+      "rank": 28
     },
     {
       "id": "spotify-2qTOEF1FGF5AXkIglBhNby",
@@ -873,7 +843,7 @@
       "web_thumbs": 1,
       "web_plays": 4,
       "web_videos": 0,
-      "positionBonus": 3,
+      "positionBonus": 7,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -884,10 +854,40 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 23.1
+        "effective_age": 24.1
       },
-      "previous_rank": 25,
-      "score": 387.5,
+      "previous_rank": 30,
+      "score": 373.7,
+      "rank": 29
+    },
+    {
+      "id": "spotify-2Be7QYkof8dsmkUdmDaCvz",
+      "song_title": "Muffler - Shema",
+      "author": "Muffler",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27306979ad6d5a9074b459c5bf2",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/2Be7QYkof8dsmkUdmDaCvz",
+      "discord_url": "https://open.spotify.com/track/2Be7QYkof8dsmkUdmDaCvz",
+      "posted_at": "2026-11-13T00:00:00.000Z",
+      "web_thumbs": 2,
+      "web_plays": 4,
+      "web_videos": 0,
+      "positionBonus": 5,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 2,
+        "plays": 4,
+        "videos": 0,
+        "raw_points": 104,
+        "penalty_base": 104,
+        "multiplier": 1.35,
+        "is_newcomer": false,
+        "effective_age": 24.1
+      },
+      "previous_rank": null,
+      "score": 370.8,
       "rank": 30
     }
   ]
