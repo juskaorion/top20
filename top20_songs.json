@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T02:30:21.491Z",
+  "last_updated": "2026-12-08T07:05:56.825Z",
   "top_songs": [
     {
       "id": "1578085094780837968",
@@ -12,22 +12,22 @@
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578085094780837968",
       "posted_at": "2026-12-03T16:26:45.999Z",
       "web_thumbs": 0,
-      "web_plays": 4,
+      "web_plays": 5,
       "web_videos": 0,
       "stats": {
         "reactions": 4,
         "comments": 0,
         "thumbs": 0,
-        "plays": 4,
+        "plays": 5,
         "videos": 0,
-        "raw_points": 112,
-        "penalty_base": 112,
-        "multiplier": 1.37,
+        "raw_points": 132.5,
+        "penalty_base": 132.5,
+        "multiplier": 1.44,
         "is_newcomer": true,
-        "effective_age": 0.4
+        "effective_age": 1.6
       },
-      "previous_rank": 2,
-      "score": 904.2,
+      "previous_rank": 1,
+      "score": 901.2,
       "rank": 1
     },
     {
@@ -41,23 +41,53 @@
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
       "posted_at": "2026-11-29T19:28:08.957Z",
       "web_thumbs": 7,
-      "web_plays": 16,
+      "web_plays": 17,
       "web_videos": 1,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 7,
-        "plays": 16,
+        "plays": 17,
         "videos": 1,
-        "raw_points": 426.5,
-        "penalty_base": 426.5,
-        "multiplier": 2.42,
+        "raw_points": 447,
+        "penalty_base": 447,
+        "multiplier": 2.49,
         "is_newcomer": false,
-        "effective_age": 7.3
+        "effective_age": 8.5
       },
-      "previous_rank": 1,
-      "score": 888.1,
+      "previous_rank": 2,
+      "score": 861.8,
       "rank": 2
+    },
+    {
+      "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
+      "song_title": "DJ Sofa - Ten Ton Heavy",
+      "author": "DJ Sofa",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
+      "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 2,
+      "web_plays": 1,
+      "web_videos": 0,
+      "positionBonus": 20,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 2,
+        "plays": 1,
+        "videos": 0,
+        "raw_points": 42.5,
+        "penalty_base": 42.5,
+        "multiplier": 1.14,
+        "is_newcomer": true,
+        "effective_age": 1.3
+      },
+      "previous_rank": 5,
+      "score": 842.5,
+      "rank": 3
     },
     {
       "id": "spotify-3J8tu7yCDoa3T23PWqpqCK",
@@ -72,7 +102,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 19,
+      "positionBonus": 18,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -83,11 +113,41 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": true,
-        "effective_age": 0.1
+        "effective_age": 1.3
       },
-      "previous_rank": 4,
-      "score": 838,
-      "rank": 3
+      "previous_rank": 3,
+      "score": 819.8,
+      "rank": 4
+    },
+    {
+      "id": "spotify-1XPexsgdN6OVOaFkck7m2k",
+      "song_title": "Marko Laine - Steelworks",
+      "author": "Marko Laine",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273578eca9a20a4142416dd6ec1",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
+      "discord_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
+      "posted_at": "2026-12-03T00:00:00.000Z",
+      "web_thumbs": 2,
+      "web_plays": 1,
+      "web_videos": 0,
+      "positionBonus": 10,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 2,
+        "plays": 1,
+        "videos": 0,
+        "raw_points": 42.5,
+        "penalty_base": 42.5,
+        "multiplier": 1.14,
+        "is_newcomer": true,
+        "effective_age": 2.3
+      },
+      "previous_rank": 7,
+      "score": 817.1,
+      "rank": 5
     },
     {
       "id": "1578330591932448949",
@@ -96,7 +156,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/193373550533541898/a775e420d662e76d1118867e030d4893.webp?size=128",
       "message_text": "Tuli kaiveltua vanhoja juttuja mitä tehny ja tuli vastaan vähän raffimpaa kamaa 😅 Mietin jos joku haluu pistää pyörimään ja nojata pikkasen GTA haippiin nii tässä on mun yhteen toiseen battleen tekemä San Andreas themen flippaus 🤣 on aika karhee ja viimeistelemätön mutta potkii ainaki",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_4.mp3?v=1796610616417",
+      "audio_url": "https://www.djorion.fi/top20//rank_6.mp3?v=1796713539367",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578330591932448949",
       "posted_at": "2026-12-04T08:42:17.081Z",
       "web_thumbs": 0,
@@ -112,41 +172,11 @@
         "penalty_base": 30,
         "multiplier": 1.1,
         "is_newcomer": true,
-        "effective_age": 0
+        "effective_age": 0.9
       },
-      "previous_rank": 5,
-      "score": 830,
-      "rank": 4
-    },
-    {
-      "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
-      "song_title": "DJ Sofa - Ten Ton Heavy",
-      "author": "DJ Sofa",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 1,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 20,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 1,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 11,
-        "penalty_base": 11,
-        "multiplier": 1.04,
-        "is_newcomer": true,
-        "effective_age": 0.1
-      },
-      "previous_rank": 8,
-      "score": 829.5,
-      "rank": 5
+      "previous_rank": 4,
+      "score": 816.1,
+      "rank": 6
     },
     {
       "id": "spotify-6b6RjePh6mJgyfsPneFqTj",
@@ -158,36 +188,6 @@
       "audio_url": "https://open.spotify.com/track/6b6RjePh6mJgyfsPneFqTj",
       "discord_url": "https://open.spotify.com/track/6b6RjePh6mJgyfsPneFqTj",
       "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 20,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 0.1
-      },
-      "previous_rank": 6,
-      "score": 818.6,
-      "rank": 6
-    },
-    {
-      "id": "spotify-1XPexsgdN6OVOaFkck7m2k",
-      "song_title": "Marko Laine - Steelworks",
-      "author": "Marko Laine",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273578eca9a20a4142416dd6ec1",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
-      "discord_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
-      "posted_at": "2026-12-03T00:00:00.000Z",
       "web_thumbs": 1,
       "web_plays": 0,
       "web_videos": 0,
@@ -202,11 +202,131 @@
         "penalty_base": 11,
         "multiplier": 1.04,
         "is_newcomer": true,
-        "effective_age": 1.1
+        "effective_age": 1.3
       },
-      "previous_rank": 7,
-      "score": 812.5,
+      "previous_rank": 6,
+      "score": 809.9,
       "rank": 7
+    },
+    {
+      "id": "spotify-4KEJd2As7rAGidJhDqRV3w",
+      "song_title": "Digital Mindz - Liminality",
+      "author": "Digital Mindz",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731d569644ef0a8169b0856584",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/4KEJd2As7rAGidJhDqRV3w",
+      "discord_url": "https://open.spotify.com/track/4KEJd2As7rAGidJhDqRV3w",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 19,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 1.3
+      },
+      "previous_rank": null,
+      "score": 801.5,
+      "rank": 8
+    },
+    {
+      "id": "spotify-6HhzlPsdmRUF3nfGLZj7c8",
+      "song_title": "LXHXNTER, KPHK, NOIR, DJ FKU - BINGO!",
+      "author": "LXHXNTER, KPHK, NOIR, DJ FKU",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273f5d29121df3751d13fb2decf",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6HhzlPsdmRUF3nfGLZj7c8",
+      "discord_url": "https://open.spotify.com/track/6HhzlPsdmRUF3nfGLZj7c8",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 16,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 1.3
+      },
+      "previous_rank": null,
+      "score": 798.5,
+      "rank": 9
+    },
+    {
+      "id": "spotify-3Htt6o7IRv4HqRn1LrumIQ",
+      "song_title": "Freestyle Man - Vorbeiflug",
+      "author": "Freestyle Man",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e28708e1dbd5020cd32f45cf",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "discord_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 15,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 1.3
+      },
+      "previous_rank": null,
+      "score": 797.5,
+      "rank": 10
+    },
+    {
+      "id": "spotify-7Bd8lmLrXQfGUky1FsZ6U7",
+      "song_title": "Elektronomia - Venom",
+      "author": "Elektronomia",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2738e60342e47c8ae261b426c23",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/7Bd8lmLrXQfGUky1FsZ6U7",
+      "discord_url": "https://open.spotify.com/track/7Bd8lmLrXQfGUky1FsZ6U7",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 14,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 1.3
+      },
+      "previous_rank": null,
+      "score": 796.5,
+      "rank": 11
     },
     {
       "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
@@ -218,25 +338,55 @@
       "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
       "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
       "posted_at": "2026-11-28T00:00:00.000Z",
-      "web_thumbs": 20,
+      "web_thumbs": 21,
       "web_plays": 5,
       "web_videos": 2,
-      "positionBonus": 13,
+      "positionBonus": 12,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 20,
+        "thumbs": 21,
         "plays": 5,
         "videos": 2,
-        "raw_points": 399.3,
-        "penalty_base": 442.5,
-        "multiplier": 2.48,
+        "raw_points": 400.3,
+        "penalty_base": 453.5,
+        "multiplier": 2.51,
         "is_newcomer": false,
-        "effective_age": 9.1
+        "effective_age": 10.3
       },
-      "previous_rank": 3,
-      "score": 808.1,
-      "rank": 8
+      "previous_rank": 8,
+      "score": 763.2,
+      "rank": 12
+    },
+    {
+      "id": "spotify-39KZLcRRhIQEScb69sp4Ki",
+      "song_title": "Stereo Terror, END/VR - Murder On The Dancefloor - END/VR Remix",
+      "author": "Stereo Terror, END/VR",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273646dd38be703e047c9c4b192",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/39KZLcRRhIQEScb69sp4Ki",
+      "discord_url": "https://open.spotify.com/track/39KZLcRRhIQEScb69sp4Ki",
+      "posted_at": "2026-12-02T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 11,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 6.3
+      },
+      "previous_rank": null,
+      "score": 726,
+      "rank": 13
     },
     {
       "id": "1576061786912727042",
@@ -245,7 +395,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/296652804909694976/7052809f8d17a18aba964856c2330ff7.webp?size=128",
       "message_text": "Siitä jakoon uutta kovempaa teknoo",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_9.mp3?v=1796610618881",
+      "audio_url": "https://www.djorion.fi/top20//rank_14.mp3?v=1796713541524",
       "discord_url": "https://discord.com/channels/1174754304758907002/1404380880364900425/1576061786912727042",
       "posted_at": "2026-11-28T02:26:51.812Z",
       "web_thumbs": 2,
@@ -261,11 +411,11 @@
         "penalty_base": 293,
         "multiplier": 1.98,
         "is_newcomer": false,
-        "effective_age": 9
+        "effective_age": 10.2
       },
-      "previous_rank": 10,
-      "score": 752.8,
-      "rank": 9
+      "previous_rank": 9,
+      "score": 721,
+      "rank": 14
     },
     {
       "id": "1573702038200783009",
@@ -274,7 +424,7 @@
       "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
       "message_text": "Uutta pianoo!",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_10.mp3?v=1796610621490",
+      "audio_url": "https://www.djorion.fi/top20//rank_15.mp3?v=1796713543846",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573702038200783009",
       "posted_at": "2026-11-21T14:10:03.877Z",
       "web_thumbs": 8,
@@ -290,11 +440,11 @@
         "penalty_base": 843.5,
         "multiplier": 3.81,
         "is_newcomer": false,
-        "effective_age": 15.5
+        "effective_age": 16.7
       },
-      "previous_rank": 9,
-      "score": 745.2,
-      "rank": 10
+      "previous_rank": 10,
+      "score": 683.9,
+      "rank": 15
     },
     {
       "id": "spotify-1tbrnbkKNCy1ba6A6icUpv",
@@ -309,7 +459,7 @@
       "web_thumbs": 2,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 16,
+      "positionBonus": 13,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -320,11 +470,11 @@
         "penalty_base": 22,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 7.1
+        "effective_age": 8.3
       },
       "previous_rank": 11,
-      "score": 635.1,
-      "rank": 11
+      "score": 614.8,
+      "rank": 16
     },
     {
       "id": "spotify-1el5fRJGNqdZnpEcs1QQUO",
@@ -339,7 +489,7 @@
       "web_thumbs": 1,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 11,
+      "positionBonus": 3,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -350,11 +500,11 @@
         "penalty_base": 72.5,
         "multiplier": 1.24,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.3
       },
       "previous_rank": 12,
-      "score": 614.1,
-      "rank": 12
+      "score": 586.2,
+      "rank": 17
     },
     {
       "id": "spotify-6q6qY1FXdQti6RUP55t5T5",
@@ -369,7 +519,7 @@
       "web_thumbs": 1,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 18,
+      "positionBonus": 9,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -380,11 +530,11 @@
         "penalty_base": 11,
         "multiplier": 1.04,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.3
       },
-      "previous_rank": 15,
-      "score": 587.6,
-      "rank": 13
+      "previous_rank": 13,
+      "score": 561.9,
+      "rank": 18
     },
     {
       "id": "spotify-3ryWq7kHDbdcgx502JnyqB",
@@ -399,7 +549,7 @@
       "web_thumbs": 1,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 15,
+      "positionBonus": 8,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -410,41 +560,11 @@
         "penalty_base": 11,
         "multiplier": 1.04,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.3
       },
-      "previous_rank": 13,
-      "score": 584.6,
-      "rank": 14
-    },
-    {
-      "id": "spotify-0wbzCTHYNxSKprZNv1opfV",
-      "song_title": "DeejaVu, Barmuda, Rogix - Antidote",
-      "author": "DeejaVu, Barmuda, Rogix",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730dd8efc9e54b0fb588056c19",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0wbzCTHYNxSKprZNv1opfV",
-      "discord_url": "https://open.spotify.com/track/0wbzCTHYNxSKprZNv1opfV",
-      "posted_at": "2026-11-27T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 14,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 10.1
-      },
-      "previous_rank": 16,
-      "score": 577.6,
-      "rank": 15
+      "previous_rank": 14,
+      "score": 560.9,
+      "rank": 19
     },
     {
       "id": "spotify-6F7ZvGWENeoMfkZjbF2IuS",
@@ -459,7 +579,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 12,
+      "positionBonus": 6,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -470,11 +590,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.3
       },
-      "previous_rank": 14,
-      "score": 575.6,
-      "rank": 16
+      "previous_rank": 16,
+      "score": 553.5,
+      "rank": 20
+    },
+    {
+      "id": "spotify-0wbzCTHYNxSKprZNv1opfV",
+      "song_title": "DeejaVu, Barmuda, Rogix - Antidote",
+      "author": "DeejaVu, Barmuda, Rogix",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730dd8efc9e54b0fb588056c19",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/0wbzCTHYNxSKprZNv1opfV",
+      "discord_url": "https://open.spotify.com/track/0wbzCTHYNxSKprZNv1opfV",
+      "posted_at": "2026-11-27T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 4,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 11.3
+      },
+      "previous_rank": 15,
+      "score": 551.5,
+      "rank": 21
     },
     {
       "id": "1573794639347982538",
@@ -483,7 +633,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "Lauantai muushi, pidempää ollu mielessä, mut nyt sai väännettyä ajan kuluks. niin samoissa menee orkkiski.",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_17.mp3?v=1796523513268",
+      "audio_url": "https://www.djorion.fi/top20//rank_22.mp3?v=1796713546268",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573794639347982538",
       "posted_at": "2026-11-21T20:18:01.711Z",
       "web_thumbs": 0,
@@ -499,11 +649,11 @@
         "penalty_base": 211,
         "multiplier": 1.7,
         "is_newcomer": false,
-        "effective_age": 15.3
+        "effective_age": 16.4
       },
       "previous_rank": 17,
-      "score": 560.1,
-      "rank": 17
+      "score": 532.7,
+      "rank": 22
     },
     {
       "id": "1573798577975857365-1",
@@ -512,7 +662,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "tosta. vielä 2kpl, erittäin vanhaa edittiä jota ei oo ikinä tullu jaettuu, vanhempaa  funk edittiä, tehty Winning Teamstäkin tutunu Iskun:n kanssa. jos jollain käyttöä vaikka alkuiltaan. tb 2016 tai jotain... 😄",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_18.mp3?v=1796523515424",
+      "audio_url": "https://www.djorion.fi/top20//rank_23.mp3?v=1796713548480",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573798577975857365",
       "posted_at": "2026-11-21T20:33:40.753Z",
       "web_thumbs": 0,
@@ -528,11 +678,11 @@
         "penalty_base": 102.5,
         "multiplier": 1.34,
         "is_newcomer": false,
-        "effective_age": 15.2
+        "effective_age": 16.4
       },
       "previous_rank": 18,
-      "score": 526.3,
-      "rank": 18
+      "score": 504.8,
+      "rank": 23
     },
     {
       "id": "1574190745252798484",
@@ -541,7 +691,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/341193103652421632/a_9d42ae3380760d1b63e208eb86131b91.gif?size=128",
       "message_text": "Moro ja isot kiitokset ryhmään pääsystä!👊 🔥 \n\nRikotaanpa jää saman tien ja laitetaan jakoon meikän hardstyle remix alkuvuodelta, mistäpä muustakaan kuin J-Cutin ja Kolt Siewertsin The Flute Tunesta <:gnomed:503234214129434633>",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_19.mp3?v=1796523517511",
+      "audio_url": "https://www.djorion.fi/top20//rank_24.mp3?v=1796713550664",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1574190745252798484",
       "posted_at": "2026-11-22T22:32:00.718Z",
       "web_thumbs": 0,
@@ -557,11 +707,11 @@
         "penalty_base": 28,
         "multiplier": 1.09,
         "is_newcomer": false,
-        "effective_age": 14.2
+        "effective_age": 15.4
       },
       "previous_rank": 19,
-      "score": 518.9,
-      "rank": 19
+      "score": 501.3,
+      "rank": 24
     },
     {
       "id": "1573798577975857365",
@@ -570,7 +720,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "tosta. vielä 2kpl, erittäin vanhaa edittiä jota ei oo ikinä tullu jaettuu, vanhempaa  funk edittiä, tehty Winning Teamstäkin tutunu Iskun:n kanssa. jos jollain käyttöä vaikka alkuiltaan. tb 2016 tai jotain... 😄",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_20.mp3?v=1796523519953",
+      "audio_url": "https://www.djorion.fi/top20//rank_25.mp3?v=1796713553192",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1573798577975857365",
       "posted_at": "2026-11-21T20:33:40.753Z",
       "web_thumbs": 0,
@@ -586,11 +736,11 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 15.2
+        "effective_age": 16.4
       },
       "previous_rank": 20,
-      "score": 513.5,
-      "rank": 20
+      "score": 494.1,
+      "rank": 25
     },
     {
       "id": "spotify-3mAvpqAy3Sa6lV5wUYY1IW",
@@ -616,41 +766,11 @@
         "penalty_base": 80.5,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.3
       },
       "previous_rank": 21,
-      "score": 495.6,
-      "rank": 21
-    },
-    {
-      "id": "spotify-2rvdWfMRdIDlKg7QS4BY8t",
-      "song_title": "Ultralum, Verneri Pohjola, Helsinski, Tuomo, Jazz Kuramatto, BDF - Lucky Penny - BDF Recreational Suite - 02 Dramatik Imperial Mix",
-      "author": "Ultralum, Verneri Pohjola, Helsinski, Tuomo, Jazz Kuramatto, BDF",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27387651d9d2e8c8145b8368e3e",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/2rvdWfMRdIDlKg7QS4BY8t",
-      "discord_url": "https://open.spotify.com/track/2rvdWfMRdIDlKg7QS4BY8t",
-      "posted_at": "2026-11-20T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 3,
-      "web_videos": 0,
-      "positionBonus": 10,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 3,
-        "videos": 0,
-        "raw_points": 61.5,
-        "penalty_base": 61.5,
-        "multiplier": 1.21,
-        "is_newcomer": false,
-        "effective_age": 17.1
-      },
-      "previous_rank": 23,
-      "score": 493.3,
-      "rank": 22
+      "score": 475.2,
+      "rank": 26
     },
     {
       "id": "spotify-6c9huBMu3DDO2i7aSSz6Oj",
@@ -665,7 +785,7 @@
       "web_thumbs": 0,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 9,
+      "positionBonus": 7,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -676,11 +796,71 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18.3
+      },
+      "previous_rank": 23,
+      "score": 470.9,
+      "rank": 27
+    },
+    {
+      "id": "spotify-2rvdWfMRdIDlKg7QS4BY8t",
+      "song_title": "Ultralum, Verneri Pohjola, Helsinski, Tuomo, Jazz Kuramatto, BDF - Lucky Penny - BDF Recreational Suite - 02 Dramatik Imperial Mix",
+      "author": "Ultralum, Verneri Pohjola, Helsinski, Tuomo, Jazz Kuramatto, BDF",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27387651d9d2e8c8145b8368e3e",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/2rvdWfMRdIDlKg7QS4BY8t",
+      "discord_url": "https://open.spotify.com/track/2rvdWfMRdIDlKg7QS4BY8t",
+      "posted_at": "2026-11-20T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 3,
+      "web_videos": 0,
+      "positionBonus": 5,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 3,
+        "videos": 0,
+        "raw_points": 61.5,
+        "penalty_base": 61.5,
+        "multiplier": 1.21,
+        "is_newcomer": false,
+        "effective_age": 18.3
       },
       "previous_rank": 22,
-      "score": 492.3,
-      "rank": 23
+      "score": 468.9,
+      "rank": 28
+    },
+    {
+      "id": "spotify-7JXcyHMPc37mNuCQWfpTV7",
+      "song_title": "YOTTO - Aviate",
+      "author": "YOTTO",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27308da6a9a03cbb772bb3ad5ce",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/7JXcyHMPc37mNuCQWfpTV7",
+      "discord_url": "https://open.spotify.com/track/7JXcyHMPc37mNuCQWfpTV7",
+      "posted_at": "2026-11-19T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 1,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 19.3
+      },
+      "previous_rank": null,
+      "score": 440.5,
+      "rank": 29
     },
     {
       "id": "1571976447281598608",
@@ -689,205 +869,26 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/1491492786627936368/5445ffd7ffb201a98393cbdf684ea4b1.webp?size=128",
       "message_text": "Viimeinkin sain aikaiseksi palata tohon edelliseen skaba raitaan. Tässäpä siis jakoon eräänlainen tulkinta Join Me in Death kappaleesta 🙂",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_24.mp3?v=1796523524021",
+      "audio_url": "https://www.djorion.fi/top20//rank_30.mp3?v=1796713556824",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1571976447281598608",
       "posted_at": "2026-11-16T19:53:10.942Z",
       "web_thumbs": 4,
-      "web_plays": 14,
+      "web_plays": 15,
       "web_videos": 0,
       "stats": {
         "reactions": 2,
         "comments": 0,
         "thumbs": 4,
-        "plays": 14,
+        "plays": 15,
         "videos": 0,
-        "raw_points": 324,
-        "penalty_base": 324,
-        "multiplier": 2.08,
+        "raw_points": 344.5,
+        "penalty_base": 344.5,
+        "multiplier": 2.15,
         "is_newcomer": false,
-        "effective_age": 20.3
+        "effective_age": 21.5
       },
       "previous_rank": 24,
-      "score": 454.7,
-      "rank": 24
-    },
-    {
-      "id": "1571870403196878969",
-      "song_title": "Robin Packalen - Tilttaamaan (@justpikee Remix)",
-      "author": "Robin Packalen",
-      "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
-      "message_text": "",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_25.mp3?v=1796523526473",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1571870403196878969",
-      "posted_at": "2026-11-16T12:51:48.062Z",
-      "web_thumbs": 0,
-      "web_plays": 6,
-      "web_videos": 0,
-      "stats": {
-        "reactions": 1,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 6,
-        "videos": 0,
-        "raw_points": 130.5,
-        "penalty_base": 130.5,
-        "multiplier": 1.44,
-        "is_newcomer": false,
-        "effective_age": 20.6
-      },
-      "previous_rank": 25,
-      "score": 432,
-      "rank": 25
-    },
-    {
-      "id": "spotify-1ssM44NdUNUbChO5xHzS28",
-      "song_title": "Tapani Rinne, Tuomas Norvio - Duopolistic",
-      "author": "Tapani Rinne, Tuomas Norvio",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2730ac664ffd65d1bcdabdcf6ae",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/1ssM44NdUNUbChO5xHzS28",
-      "discord_url": "https://open.spotify.com/track/1ssM44NdUNUbChO5xHzS28",
-      "posted_at": "2026-11-13T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 1,
-      "web_videos": 0,
-      "positionBonus": 6,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 1,
-        "videos": 0,
-        "raw_points": 20.5,
-        "penalty_base": 20.5,
-        "multiplier": 1.07,
-        "is_newcomer": false,
-        "effective_age": 24.1
-      },
-      "previous_rank": 26,
-      "score": 378.9,
-      "rank": 26
-    },
-    {
-      "id": "spotify-44Z3wrEErF6FMb9Sq2ssDE",
-      "song_title": "CHAXZER, LXHXNTER, DJ FKU - BADMAN FUNK",
-      "author": "CHAXZER, LXHXNTER, DJ FKU",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273818e347035183cc4eb076c0f",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/44Z3wrEErF6FMb9Sq2ssDE",
-      "discord_url": "https://open.spotify.com/track/44Z3wrEErF6FMb9Sq2ssDE",
-      "posted_at": "2026-11-13T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 1,
-      "web_videos": 0,
-      "positionBonus": 6,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 1,
-        "videos": 0,
-        "raw_points": 20.5,
-        "penalty_base": 20.5,
-        "multiplier": 1.07,
-        "is_newcomer": false,
-        "effective_age": 24.1
-      },
-      "previous_rank": 27,
-      "score": 378.9,
-      "rank": 27
-    },
-    {
-      "id": "spotify-0IzpZMYhAFmCidYMuQeLxw",
-      "song_title": "Telm & Wilson - Lose your mind",
-      "author": "Telm & Wilson",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731297948cacceadab78d74ab5",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0IzpZMYhAFmCidYMuQeLxw",
-      "discord_url": "https://open.spotify.com/track/0IzpZMYhAFmCidYMuQeLxw",
-      "posted_at": "2026-11-13T00:00:00.000Z",
-      "web_thumbs": 3,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 3,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 3,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 33,
-        "penalty_base": 33,
-        "multiplier": 1.11,
-        "is_newcomer": false,
-        "effective_age": 24.1
-      },
-      "previous_rank": null,
-      "score": 374.8,
-      "rank": 28
-    },
-    {
-      "id": "spotify-2qTOEF1FGF5AXkIglBhNby",
-      "song_title": "KLASS, ANDYON - Elektra",
-      "author": "KLASS, ANDYON",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273699c493413751cd9e0129886",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/2qTOEF1FGF5AXkIglBhNby",
-      "discord_url": "https://open.spotify.com/track/2qTOEF1FGF5AXkIglBhNby",
-      "posted_at": "2026-11-13T00:00:00.000Z",
-      "web_thumbs": 1,
-      "web_plays": 4,
-      "web_videos": 0,
-      "positionBonus": 7,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 1,
-        "plays": 4,
-        "videos": 0,
-        "raw_points": 93,
-        "penalty_base": 93,
-        "multiplier": 1.31,
-        "is_newcomer": false,
-        "effective_age": 24.1
-      },
-      "previous_rank": 30,
-      "score": 373.7,
-      "rank": 29
-    },
-    {
-      "id": "spotify-2Be7QYkof8dsmkUdmDaCvz",
-      "song_title": "Muffler - Shema",
-      "author": "Muffler",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27306979ad6d5a9074b459c5bf2",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/2Be7QYkof8dsmkUdmDaCvz",
-      "discord_url": "https://open.spotify.com/track/2Be7QYkof8dsmkUdmDaCvz",
-      "posted_at": "2026-11-13T00:00:00.000Z",
-      "web_thumbs": 2,
-      "web_plays": 4,
-      "web_videos": 0,
-      "positionBonus": 5,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 2,
-        "plays": 4,
-        "videos": 0,
-        "raw_points": 104,
-        "penalty_base": 104,
-        "multiplier": 1.35,
-        "is_newcomer": false,
-        "effective_age": 24.1
-      },
-      "previous_rank": null,
-      "score": 370.8,
+      "score": 421.9,
       "rank": 30
     }
   ]
