@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T11:01:59.527Z",
+  "last_updated": "2026-12-13T09:05:59.068Z",
   "top_songs": [
     {
       "id": "1580841383965499513",
@@ -12,22 +12,22 @@
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580841383965499513",
       "posted_at": "2026-12-11T06:59:16.550Z",
       "web_thumbs": 1,
-      "web_plays": 5,
+      "web_plays": 7,
       "web_videos": 0,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 1,
-        "plays": 5,
+        "plays": 7,
         "videos": 0,
-        "raw_points": 108,
-        "penalty_base": 108,
-        "multiplier": 1.36,
+        "raw_points": 149,
+        "penalty_base": 149,
+        "multiplier": 1.5,
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": 2,
-      "score": 908,
+      "previous_rank": 1,
+      "score": 949,
       "rank": 1
     },
     {
@@ -40,24 +40,54 @@
       "audio_url": "https://www.djorion.fi/top20//rank_2.mp3?v=1797073304013",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580648693764333680",
       "posted_at": "2026-12-10T18:13:35.626Z",
-      "web_thumbs": 0,
-      "web_plays": 1,
+      "web_thumbs": 1,
+      "web_plays": 3,
       "web_videos": 0,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 0,
-        "plays": 1,
+        "thumbs": 1,
+        "plays": 3,
         "videos": 0,
-        "raw_points": 20.5,
-        "penalty_base": 20.5,
-        "multiplier": 1.07,
+        "raw_points": 67,
+        "penalty_base": 67,
+        "multiplier": 1.22,
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": 3,
-      "score": 820.5,
+      "previous_rank": 2,
+      "score": 867,
       "rank": 2
+    },
+    {
+      "id": "spotify-13O74YOdYnXC63WotSDLkw",
+      "song_title": "Rony Rex, Alien - BDSM",
+      "author": "Rony Rex, Alien",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2736bd9404efa8cd0196edde882",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "discord_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "posted_at": "2026-12-11T00:00:00.000Z",
+      "web_thumbs": 1,
+      "web_plays": 1,
+      "web_videos": 0,
+      "positionBonus": 12,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 1,
+        "plays": 1,
+        "videos": 0,
+        "raw_points": 31.5,
+        "penalty_base": 31.5,
+        "multiplier": 1.1,
+        "is_newcomer": true,
+        "effective_age": 0
+      },
+      "previous_rank": 6,
+      "score": 843.5,
+      "rank": 3
     },
     {
       "id": "spotify-3zxo8IyJLPmgQ4EwbTuhL0",
@@ -85,19 +115,19 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 3,
       "score": 820,
-      "rank": 3
+      "rank": 4
     },
     {
-      "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
-      "song_title": "DeejaVu - So Into You",
-      "author": "DeejaVu",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27336ba0a86eb2346d2f18e554c",
+      "id": "spotify-1THLnbeW8oIueN0oSxkFfj",
+      "song_title": "EBEN - No Regrets",
+      "author": "EBEN",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27378082638cbd7095dbe98fe81",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
-      "discord_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "audio_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
+      "discord_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -115,19 +145,19 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 7,
       "score": 819,
-      "rank": 4
+      "rank": 5
     },
     {
-      "id": "spotify-7afiJjPYJhQXjB2w8vMLNX",
-      "song_title": "Que$o, NossaMaikola, DJ FKU - MONTAGEM NUBLADO",
-      "author": "Que$o, NossaMaikola, DJ FKU",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9cd49ceb270c4052f93b3aa",
+      "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
+      "song_title": "DeejaVu - So Into You",
+      "author": "DeejaVu",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27336ba0a86eb2346d2f18e554c",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
-      "discord_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
+      "audio_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "discord_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -145,24 +175,54 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 4,
       "score": 818,
-      "rank": 5
+      "rank": 6
     },
     {
-      "id": "spotify-13O74YOdYnXC63WotSDLkw",
-      "song_title": "Rony Rex, Alien - BDSM",
-      "author": "Rony Rex, Alien",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2736bd9404efa8cd0196edde882",
+      "id": "spotify-5wYir3d6YNNpx1UbxvUflI",
+      "song_title": "finnjävel - summer's over",
+      "author": "finnjävel",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2733f97ffe2d77185ad5d18a7fe",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
-      "discord_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "audio_url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI",
+      "discord_url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI",
+      "posted_at": "2026-12-09T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 1,
+      "web_videos": 0,
+      "positionBonus": 17,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 1,
+        "videos": 0,
+        "raw_points": 20.5,
+        "penalty_base": 20.5,
+        "multiplier": 1.07,
+        "is_newcomer": true,
+        "effective_age": 1.4
+      },
+      "previous_rank": 9,
+      "score": 817.6,
+      "rank": 7
+    },
+    {
+      "id": "spotify-7afiJjPYJhQXjB2w8vMLNX",
+      "song_title": "Que$o, NossaMaikola, DJ FKU - MONTAGEM NUBLADO",
+      "author": "Que$o, NossaMaikola, DJ FKU",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9cd49ceb270c4052f93b3aa",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
+      "discord_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 17,
+      "positionBonus": 16,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -175,19 +235,19 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
-      "score": 817,
-      "rank": 6
+      "previous_rank": 5,
+      "score": 816,
+      "rank": 8
     },
     {
-      "id": "spotify-1THLnbeW8oIueN0oSxkFfj",
-      "song_title": "EBEN - No Regrets",
-      "author": "EBEN",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27378082638cbd7095dbe98fe81",
+      "id": "spotify-4tlCcoO6WDMa2nPOjnuZIr",
+      "song_title": "Muffler - Superautodrome Two",
+      "author": "Muffler",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27332ffab2f910f96819cd44032",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
-      "discord_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
+      "audio_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
+      "discord_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -205,68 +265,8 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 8,
       "score": 815,
-      "rank": 7
-    },
-    {
-      "id": "spotify-4tlCcoO6WDMa2nPOjnuZIr",
-      "song_title": "Muffler - Superautodrome Two",
-      "author": "Muffler",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27332ffab2f910f96819cd44032",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
-      "discord_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
-      "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 14,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 0
-      },
-      "previous_rank": null,
-      "score": 814,
-      "rank": 8
-    },
-    {
-      "id": "spotify-5wYir3d6YNNpx1UbxvUflI",
-      "song_title": "finnjävel - summer's over",
-      "author": "finnjävel",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2733f97ffe2d77185ad5d18a7fe",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI",
-      "discord_url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI",
-      "posted_at": "2026-12-09T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 16,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 0.5
-      },
-      "previous_rank": null,
-      "score": 809.8,
       "rank": 9
     },
     {
@@ -282,7 +282,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 10,
+      "positionBonus": 13,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -293,10 +293,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 0.5
+        "effective_age": 1.4
       },
-      "previous_rank": null,
-      "score": 803.8,
+      "previous_rank": 10,
+      "score": 794.4,
       "rank": 10
     },
     {
@@ -322,10 +322,10 @@
         "penalty_base": 570,
         "multiplier": 2.9,
         "is_newcomer": false,
-        "effective_age": 12.6
+        "effective_age": 13.6
       },
-      "previous_rank": 1,
-      "score": 774.8,
+      "previous_rank": 11,
+      "score": 738.8,
       "rank": 11
     },
     {
@@ -351,10 +351,10 @@
         "penalty_base": 214.5,
         "multiplier": 1.71,
         "is_newcomer": false,
-        "effective_age": 8.8
+        "effective_age": 9.7
       },
-      "previous_rank": 4,
-      "score": 711.4,
+      "previous_rank": 12,
+      "score": 690.1,
       "rank": 12
     },
     {
@@ -370,7 +370,7 @@
       "web_thumbs": 2,
       "web_plays": 2,
       "web_videos": 1,
-      "positionBonus": 4,
+      "positionBonus": 5,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -381,41 +381,11 @@
         "penalty_base": 123,
         "multiplier": 1.41,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.4
       },
-      "previous_rank": 16,
-      "score": 666,
+      "previous_rank": 13,
+      "score": 649.5,
       "rank": 13
-    },
-    {
-      "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
-      "song_title": "DJ Sofa - Ten Ton Heavy",
-      "author": "DJ Sofa",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 2,
-      "web_plays": 4,
-      "web_videos": 0,
-      "positionBonus": 13,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 2,
-        "plays": 4,
-        "videos": 0,
-        "raw_points": 104,
-        "penalty_base": 104,
-        "multiplier": 1.35,
-        "is_newcomer": false,
-        "effective_age": 8.5
-      },
-      "previous_rank": 5,
-      "score": 663.2,
-      "rank": 14
     },
     {
       "id": "spotify-6b6RjePh6mJgyfsPneFqTj",
@@ -441,11 +411,71 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.4
       },
-      "previous_rank": 10,
-      "score": 662.4,
+      "previous_rank": 15,
+      "score": 646.1,
+      "rank": 14
+    },
+    {
+      "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
+      "song_title": "DJ Sofa - Ten Ton Heavy",
+      "author": "DJ Sofa",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731e1b8d22d21f491e76b2a920",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
+      "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 2,
+      "web_plays": 4,
+      "web_videos": 0,
+      "positionBonus": 8,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 2,
+        "plays": 4,
+        "videos": 0,
+        "raw_points": 104,
+        "penalty_base": 104,
+        "multiplier": 1.35,
+        "is_newcomer": false,
+        "effective_age": 9.4
+      },
+      "previous_rank": 14,
+      "score": 641.5,
       "rank": 15
+    },
+    {
+      "id": "spotify-3Htt6o7IRv4HqRn1LrumIQ",
+      "song_title": "Freestyle Man - Vorbeiflug",
+      "author": "Freestyle Man",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e28708e1dbd5020cd32f45cf",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "discord_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 1,
+      "web_plays": 3,
+      "web_videos": 0,
+      "positionBonus": 11,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 1,
+        "plays": 3,
+        "videos": 0,
+        "raw_points": 72.5,
+        "penalty_base": 72.5,
+        "multiplier": 1.24,
+        "is_newcomer": false,
+        "effective_age": 9.4
+      },
+      "previous_rank": 19,
+      "score": 626.3,
+      "rank": 16
     },
     {
       "id": "1578330591932448949",
@@ -454,7 +484,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/193373550533541898/a775e420d662e76d1118867e030d4893.webp?size=128",
       "message_text": "Tuli kaiveltua vanhoja juttuja mitä tehny ja tuli vastaan vähän raffimpaa kamaa 😅 Mietin jos joku haluu pistää pyörimään ja nojata pikkasen GTA haippiin nii tässä on mun yhteen toiseen battleen tekemä San Andreas themen flippaus 🤣 on aika karhee ja viimeistelemätön mutta potkii ainaki",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_16.mp3?v=1797073317450",
+      "audio_url": "https://www.djorion.fi/top20//rank_17.mp3?v=1797152756752",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578330591932448949",
       "posted_at": "2026-12-04T08:42:17.081Z",
       "web_thumbs": 0,
@@ -470,11 +500,41 @@
         "penalty_base": 78.5,
         "multiplier": 1.26,
         "is_newcomer": false,
-        "effective_age": 8.1
+        "effective_age": 9
       },
-      "previous_rank": 8,
-      "score": 640.6,
-      "rank": 16
+      "previous_rank": 16,
+      "score": 624.9,
+      "rank": 17
+    },
+    {
+      "id": "spotify-3J8tu7yCDoa3T23PWqpqCK",
+      "song_title": "Robbe, LANNÉ, CISYO - AMPH",
+      "author": "Robbe, LANNÉ, CISYO",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e34c291a0e6b7e4dcd098b04",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3J8tu7yCDoa3T23PWqpqCK",
+      "discord_url": "https://open.spotify.com/track/3J8tu7yCDoa3T23PWqpqCK",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 3,
+      "web_videos": 0,
+      "positionBonus": 14,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 3,
+        "videos": 0,
+        "raw_points": 61.5,
+        "penalty_base": 61.5,
+        "multiplier": 1.21,
+        "is_newcomer": false,
+        "effective_age": 9.4
+      },
+      "previous_rank": 20,
+      "score": 622.9,
+      "rank": 18
     },
     {
       "id": "spotify-1XPexsgdN6OVOaFkck7m2k",
@@ -489,7 +549,7 @@
       "web_thumbs": 2,
       "web_plays": 4,
       "web_videos": 0,
-      "positionBonus": 7,
+      "positionBonus": 4,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -500,11 +560,11 @@
         "penalty_base": 104,
         "multiplier": 1.35,
         "is_newcomer": false,
-        "effective_age": 9.5
+        "effective_age": 10.4
       },
-      "previous_rank": 11,
-      "score": 639,
-      "rank": 17
+      "previous_rank": 17,
+      "score": 619.3,
+      "rank": 19
     },
     {
       "id": "1576061786912727042",
@@ -513,7 +573,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/296652804909694976/7052809f8d17a18aba964856c2330ff7.webp?size=128",
       "message_text": "Siitä jakoon uutta kovempaa teknoo",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_18.mp3?v=1797073319526",
+      "audio_url": "https://www.djorion.fi/top20//rank_20.mp3?v=1797152759067",
       "discord_url": "https://discord.com/channels/1174754304758907002/1404380880364900425/1576061786912727042",
       "posted_at": "2026-11-28T02:26:51.812Z",
       "web_thumbs": 2,
@@ -529,101 +589,11 @@
         "penalty_base": 375,
         "multiplier": 2.25,
         "is_newcomer": false,
-        "effective_age": 14.4
+        "effective_age": 15.3
       },
-      "previous_rank": 6,
-      "score": 638.9,
-      "rank": 18
-    },
-    {
-      "id": "spotify-3Htt6o7IRv4HqRn1LrumIQ",
-      "song_title": "Freestyle Man - Vorbeiflug",
-      "author": "Freestyle Man",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e28708e1dbd5020cd32f45cf",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
-      "discord_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 1,
-      "web_plays": 3,
-      "web_videos": 0,
-      "positionBonus": 5,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 1,
-        "plays": 3,
-        "videos": 0,
-        "raw_points": 72.5,
-        "penalty_base": 72.5,
-        "multiplier": 1.24,
-        "is_newcomer": false,
-        "effective_age": 8.5
-      },
-      "previous_rank": 12,
-      "score": 635.7,
-      "rank": 19
-    },
-    {
-      "id": "spotify-3J8tu7yCDoa3T23PWqpqCK",
-      "song_title": "Robbe, LANNÉ, CISYO - AMPH",
-      "author": "Robbe, LANNÉ, CISYO",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e34c291a0e6b7e4dcd098b04",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3J8tu7yCDoa3T23PWqpqCK",
-      "discord_url": "https://open.spotify.com/track/3J8tu7yCDoa3T23PWqpqCK",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 3,
-      "web_videos": 0,
-      "positionBonus": 11,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 3,
-        "videos": 0,
-        "raw_points": 61.5,
-        "penalty_base": 61.5,
-        "multiplier": 1.21,
-        "is_newcomer": false,
-        "effective_age": 8.5
-      },
-      "previous_rank": 7,
-      "score": 634.9,
+      "previous_rank": 18,
+      "score": 611,
       "rank": 20
-    },
-    {
-      "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
-      "song_title": "VTRAC - Anthelion",
-      "author": "VTRAC",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273fdb39e2ba6becc4284b41c2c",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
-      "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
-      "posted_at": "2026-11-28T00:00:00.000Z",
-      "web_thumbs": 22,
-      "web_plays": 7,
-      "web_videos": 2,
-      "positionBonus": 3,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 22,
-        "plays": 7,
-        "videos": 2,
-        "raw_points": 442.2,
-        "penalty_base": 505.5,
-        "multiplier": 2.69,
-        "is_newcomer": false,
-        "effective_age": 14.5
-      },
-      "previous_rank": 9,
-      "score": 621.1,
-      "rank": 21
     },
     {
       "id": "spotify-6IxA3SQbVug9w0BGe7pLjj",
@@ -638,7 +608,7 @@
       "web_thumbs": 0,
       "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 8,
+      "positionBonus": 10,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -649,11 +619,11 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.4
       },
-      "previous_rank": 13,
-      "score": 619.2,
-      "rank": 22
+      "previous_rank": 22,
+      "score": 607.1,
+      "rank": 21
     },
     {
       "id": "spotify-6HhzlPsdmRUF3nfGLZj7c8",
@@ -679,10 +649,40 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.4
       },
-      "previous_rank": 15,
-      "score": 615.5,
+      "previous_rank": 23,
+      "score": 602.2,
+      "rank": 22
+    },
+    {
+      "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
+      "song_title": "VTRAC - Anthelion",
+      "author": "VTRAC",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273fdb39e2ba6becc4284b41c2c",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
+      "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
+      "posted_at": "2026-11-28T00:00:00.000Z",
+      "web_thumbs": 22,
+      "web_plays": 8,
+      "web_videos": 2,
+      "positionBonus": 7,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 22,
+        "plays": 8,
+        "videos": 2,
+        "raw_points": 462.7,
+        "penalty_base": 526,
+        "multiplier": 2.75,
+        "is_newcomer": false,
+        "effective_age": 15.4
+      },
+      "previous_rank": 21,
+      "score": 598.1,
       "rank": 23
     },
     {
@@ -698,7 +698,7 @@
       "web_thumbs": 1,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 9,
+      "positionBonus": 6,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -709,10 +709,10 @@
         "penalty_base": 31.5,
         "multiplier": 1.1,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.4
       },
-      "previous_rank": 14,
-      "score": 614.3,
+      "previous_rank": 24,
+      "score": 597.6,
       "rank": 24
     },
     {
@@ -728,7 +728,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 12,
+      "positionBonus": 9,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -739,10 +739,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 8.5
+        "effective_age": 9.4
       },
-      "previous_rank": 17,
-      "score": 610.5,
+      "previous_rank": 25,
+      "score": 594.2,
       "rank": 25
     },
     {
@@ -758,7 +758,7 @@
       "web_thumbs": 0,
       "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 1,
+      "positionBonus": 2,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -769,10 +769,10 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 10.5
+        "effective_age": 11.4
       },
-      "previous_rank": 18,
-      "score": 581.5,
+      "previous_rank": 26,
+      "score": 568.4,
       "rank": 26
     },
     {
@@ -788,7 +788,7 @@
       "web_thumbs": 2,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 6,
+      "positionBonus": 3,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -799,10 +799,10 @@
         "penalty_base": 83.5,
         "multiplier": 1.28,
         "is_newcomer": false,
-        "effective_age": 12.5
+        "effective_age": 13.4
       },
-      "previous_rank": 19,
-      "score": 574.5,
+      "previous_rank": 27,
+      "score": 555.6,
       "rank": 27
     },
     {
@@ -829,10 +829,10 @@
         "penalty_base": 134,
         "multiplier": 1.45,
         "is_newcomer": false,
-        "effective_age": 15.5
+        "effective_age": 16.4
       },
-      "previous_rank": 20,
-      "score": 541.1,
+      "previous_rank": 28,
+      "score": 523.1,
       "rank": 28
     },
     {
@@ -859,10 +859,10 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 15.5
+        "effective_age": 16.4
       },
-      "previous_rank": 21,
-      "score": 521.6,
+      "previous_rank": 29,
+      "score": 505.3,
       "rank": 29
     },
     {
@@ -889,10 +889,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 15.5
+        "effective_age": 16.4
       },
-      "previous_rank": 22,
-      "score": 512,
+      "previous_rank": 30,
+      "score": 497.1,
       "rank": 30
     }
   ]
