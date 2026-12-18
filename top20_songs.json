@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T01:47:11.914Z",
+  "last_updated": "2026-12-18T00:29:57.666Z",
   "top_songs": [
     {
       "id": "1580841383965499513",
@@ -12,22 +12,22 @@
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580841383965499513",
       "posted_at": "2026-12-11T06:59:16.550Z",
       "web_thumbs": 3,
-      "web_plays": 16,
+      "web_plays": 19,
       "web_videos": 0,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 3,
-        "plays": 16,
+        "plays": 19,
         "videos": 0,
-        "raw_points": 344.5,
-        "penalty_base": 344.5,
-        "multiplier": 2.15,
+        "raw_points": 406,
+        "penalty_base": 406,
+        "multiplier": 2.35,
         "is_newcomer": true,
-        "effective_age": 2.8
+        "effective_age": 6.7
       },
       "previous_rank": 1,
-      "score": 1063.8,
+      "score": 992.2,
       "rank": 1
     },
     {
@@ -43,7 +43,7 @@
       "web_thumbs": 2,
       "web_plays": 6,
       "web_videos": 1,
-      "positionBonus": 13,
+      "positionBonus": 12,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -53,11 +53,11 @@
         "raw_points": 205,
         "penalty_base": 205,
         "multiplier": 1.68,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 2,
-      "score": 880,
+      "score": 757.5,
       "rank": 2
     },
     {
@@ -82,11 +82,11 @@
         "raw_points": 206.5,
         "penalty_base": 206.5,
         "multiplier": 1.69,
-        "is_newcomer": true,
-        "effective_age": 6.3
+        "is_newcomer": false,
+        "effective_age": 7.3
       },
       "previous_rank": 3,
-      "score": 862.6,
+      "score": 741,
       "rank": 3
     },
     {
@@ -112,11 +112,11 @@
         "raw_points": 134,
         "penalty_base": 134,
         "multiplier": 1.45,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 4,
-      "score": 835.4,
+      "score": 716.9,
       "rank": 4
     },
     {
@@ -132,7 +132,7 @@
       "web_thumbs": 0,
       "web_plays": 3,
       "web_videos": 1,
-      "positionBonus": 14,
+      "positionBonus": 18,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -142,11 +142,11 @@
         "raw_points": 121.5,
         "penalty_base": 121.5,
         "multiplier": 1.41,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 5,
-      "score": 820.3,
+      "score": 706.3,
       "rank": 5
     },
     {
@@ -162,7 +162,7 @@
       "web_thumbs": 0,
       "web_plays": 4,
       "web_videos": 0,
-      "positionBonus": 11,
+      "positionBonus": 15,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -172,11 +172,11 @@
         "raw_points": 82,
         "penalty_base": 82,
         "multiplier": 1.27,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 6,
-      "score": 788.6,
+      "score": 676.3,
       "rank": 6
     },
     {
@@ -202,11 +202,11 @@
         "raw_points": 41,
         "penalty_base": 41,
         "multiplier": 1.14,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 7,
-      "score": 766.8,
+      "score": 652.3,
       "rank": 7
     },
     {
@@ -222,7 +222,7 @@
       "web_thumbs": 0,
       "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 18,
+      "positionBonus": 16,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -232,11 +232,11 @@
         "raw_points": 41,
         "penalty_base": 41,
         "multiplier": 1.14,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 8,
-      "score": 765.8,
+      "score": 649.3,
       "rank": 8
     },
     {
@@ -262,11 +262,11 @@
         "raw_points": 20.5,
         "penalty_base": 20.5,
         "multiplier": 1.07,
-        "is_newcomer": true,
-        "effective_age": 6.1
+        "is_newcomer": false,
+        "effective_age": 7
       },
       "previous_rank": 9,
-      "score": 749.9,
+      "score": 636.2,
       "rank": 9
     },
     {
@@ -279,24 +279,24 @@
       "audio_url": "https://open.spotify.com/track/6IxA3SQbVug9w0BGe7pLjj",
       "discord_url": "https://open.spotify.com/track/6IxA3SQbVug9w0BGe7pLjj",
       "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 5,
+      "web_thumbs": 6,
       "web_plays": 6,
       "web_videos": 2,
       "positionBonus": 6,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 5,
+        "thumbs": 6,
         "plays": 6,
         "videos": 2,
-        "raw_points": 298,
-        "penalty_base": 298,
-        "multiplier": 1.99,
+        "raw_points": 309,
+        "penalty_base": 309,
+        "multiplier": 2.03,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
-      "previous_rank": 22,
-      "score": 652.2,
+      "previous_rank": 10,
+      "score": 630.8,
       "rank": 10
     },
     {
@@ -310,23 +310,23 @@
       "discord_url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI",
       "posted_at": "2026-12-09T00:00:00.000Z",
       "web_thumbs": 0,
-      "web_plays": 2,
+      "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 10,
+      "positionBonus": 11,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 0,
-        "plays": 2,
+        "plays": 3,
         "videos": 0,
-        "raw_points": 41,
-        "penalty_base": 41,
-        "multiplier": 1.14,
+        "raw_points": 61.5,
+        "penalty_base": 61.5,
+        "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 8.1
+        "effective_age": 9
       },
-      "previous_rank": 10,
-      "score": 627.1,
+      "previous_rank": 11,
+      "score": 625.8,
       "rank": 11
     },
     {
@@ -340,53 +340,23 @@
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578085094780837968",
       "posted_at": "2026-12-03T16:26:45.999Z",
       "web_thumbs": 0,
-      "web_plays": 10,
+      "web_plays": 11,
       "web_videos": 0,
       "stats": {
         "reactions": 4,
         "comments": 0,
         "thumbs": 0,
-        "plays": 10,
+        "plays": 11,
         "videos": 0,
-        "raw_points": 235,
-        "penalty_base": 235,
-        "multiplier": 1.78,
+        "raw_points": 255.5,
+        "penalty_base": 255.5,
+        "multiplier": 1.85,
         "is_newcomer": false,
-        "effective_age": 13.4
-      },
-      "previous_rank": 11,
-      "score": 612.7,
-      "rank": 12
-    },
-    {
-      "id": "spotify-0ZObwPzkbW2CPvFuuzQHI8",
-      "song_title": "Anders Northwell - Tekniska",
-      "author": "Anders Northwell",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9a9f0f81117bea1fe89f175",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0ZObwPzkbW2CPvFuuzQHI8",
-      "discord_url": "https://open.spotify.com/track/0ZObwPzkbW2CPvFuuzQHI8",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 3,
-      "web_plays": 2,
-      "web_videos": 2,
-      "positionBonus": 4,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 3,
-        "plays": 2,
-        "videos": 2,
-        "raw_points": 194,
-        "penalty_base": 194,
-        "multiplier": 1.65,
-        "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14.3
       },
       "previous_rank": 12,
-      "score": 607.4,
-      "rank": 13
+      "score": 597.1,
+      "rank": 12
     },
     {
       "id": "spotify-3ti97IA5mFNUtBDDtmPCl5",
@@ -401,7 +371,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 16,
+      "positionBonus": 14,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -412,40 +382,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 8.1
+        "effective_age": 9
       },
       "previous_rank": 14,
-      "score": 607,
-      "rank": 14
+      "score": 592.2,
+      "rank": 13
     },
     {
-      "id": "1576681189752840224",
-      "song_title": "Anamaria Rusi - Never Gets Old (Jay's Remix)",
-      "author": "Anamaria Rusi",
-      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
-      "message_text": "Laitetaan tämäkin tänne. Yhteistyössä Anamaria Rusin kanssa tehty remix hänen biisistä.",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_15.mp3?v=1797472029244",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
-      "posted_at": "2026-11-29T19:28:08.957Z",
-      "web_thumbs": 7,
-      "web_plays": 23,
-      "web_videos": 1,
+      "id": "spotify-0ZObwPzkbW2CPvFuuzQHI8",
+      "song_title": "Anders Northwell - Tekniska",
+      "author": "Anders Northwell",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9a9f0f81117bea1fe89f175",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/0ZObwPzkbW2CPvFuuzQHI8",
+      "discord_url": "https://open.spotify.com/track/0ZObwPzkbW2CPvFuuzQHI8",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 3,
+      "web_plays": 2,
+      "web_videos": 2,
+      "positionBonus": 2,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 7,
-        "plays": 23,
-        "videos": 1,
-        "raw_points": 570,
-        "penalty_base": 570,
-        "multiplier": 2.9,
+        "thumbs": 3,
+        "plays": 2,
+        "videos": 2,
+        "raw_points": 194,
+        "penalty_base": 194,
+        "multiplier": 1.65,
         "is_newcomer": false,
-        "effective_age": 17.3
+        "effective_age": 14
       },
       "previous_rank": 13,
-      "score": 594.2,
-      "rank": 15
+      "score": 584.3,
+      "rank": 14
     },
     {
       "id": "spotify-6b6RjePh6mJgyfsPneFqTj",
@@ -471,10 +442,39 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
+      },
+      "previous_rank": 16,
+      "score": 564,
+      "rank": 15
+    },
+    {
+      "id": "1576681189752840224",
+      "song_title": "Anamaria Rusi - Never Gets Old (Jay's Remix)",
+      "author": "Anamaria Rusi",
+      "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
+      "message_text": "Laitetaan tämäkin tänne. Yhteistyössä Anamaria Rusin kanssa tehty remix hänen biisistä.",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_16.mp3?v=1797553795267",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1576681189752840224",
+      "posted_at": "2026-11-29T19:28:08.957Z",
+      "web_thumbs": 7,
+      "web_plays": 23,
+      "web_videos": 1,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 7,
+        "plays": 23,
+        "videos": 1,
+        "raw_points": 570,
+        "penalty_base": 570,
+        "multiplier": 2.9,
+        "is_newcomer": false,
+        "effective_age": 18.2
       },
       "previous_rank": 15,
-      "score": 580.8,
+      "score": 557.1,
       "rank": 16
     },
     {
@@ -490,7 +490,7 @@
       "web_thumbs": 2,
       "web_plays": 4,
       "web_videos": 0,
-      "positionBonus": 12,
+      "positionBonus": 8,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -501,10 +501,10 @@
         "penalty_base": 104,
         "multiplier": 1.35,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
-      "previous_rank": 16,
-      "score": 578.3,
+      "previous_rank": 17,
+      "score": 557.1,
       "rank": 17
     },
     {
@@ -520,7 +520,7 @@
       "web_thumbs": 0,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 15,
+      "positionBonus": 13,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -531,10 +531,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
-      "previous_rank": 19,
-      "score": 563.8,
+      "previous_rank": 18,
+      "score": 546.4,
       "rank": 18
     },
     {
@@ -560,10 +560,10 @@
         "penalty_base": 78.5,
         "multiplier": 1.26,
         "is_newcomer": false,
-        "effective_age": 12.7
+        "effective_age": 13.7
       },
-      "previous_rank": 17,
-      "score": 562,
+      "previous_rank": 19,
+      "score": 545.9,
       "rank": 19
     },
     {
@@ -579,7 +579,7 @@
       "web_thumbs": 1,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 5,
+      "positionBonus": 7,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -590,10 +590,10 @@
         "penalty_base": 72.5,
         "multiplier": 1.24,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
-      "previous_rank": 18,
-      "score": 558.3,
+      "previous_rank": 20,
+      "score": 544.5,
       "rank": 20
     },
     {
@@ -607,23 +607,23 @@
       "discord_url": "https://open.spotify.com/track/1XPexsgdN6OVOaFkck7m2k",
       "posted_at": "2026-12-03T00:00:00.000Z",
       "web_thumbs": 2,
-      "web_plays": 4,
+      "web_plays": 5,
       "web_videos": 0,
-      "positionBonus": 9,
+      "positionBonus": 5,
       "stats": {
         "reactions": 0,
         "comments": 0,
         "thumbs": 2,
-        "plays": 4,
+        "plays": 5,
         "videos": 0,
-        "raw_points": 104,
-        "penalty_base": 104,
-        "multiplier": 1.35,
+        "raw_points": 124.5,
+        "penalty_base": 124.5,
+        "multiplier": 1.42,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15
       },
-      "previous_rank": 20,
-      "score": 557.1,
+      "previous_rank": 21,
+      "score": 542.6,
       "rank": 21
     },
     {
@@ -650,10 +650,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
-      "previous_rank": 21,
-      "score": 548.9,
+      "previous_rank": 22,
+      "score": 535.3,
       "rank": 22
     },
     {
@@ -669,7 +669,7 @@
       "web_thumbs": 1,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 7,
+      "positionBonus": 9,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -680,10 +680,10 @@
         "penalty_base": 31.5,
         "multiplier": 1.1,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
       "previous_rank": 23,
-      "score": 543.5,
+      "score": 531.3,
       "rank": 23
     },
     {
@@ -699,7 +699,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 8,
+      "positionBonus": 10,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -710,10 +710,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 13.1
+        "effective_age": 14
       },
       "previous_rank": 24,
-      "score": 539.9,
+      "score": 528.3,
       "rank": 24
     },
     {
@@ -729,7 +729,7 @@
       "web_thumbs": 0,
       "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 1,
+      "positionBonus": 4,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -740,40 +740,11 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 15.1
+        "effective_age": 16
       },
       "previous_rank": 25,
-      "score": 510.7,
+      "score": 499.2,
       "rank": 25
-    },
-    {
-      "id": "1576061786912727042",
-      "song_title": "Jonah Glue - Feel The Bass",
-      "author": "Jonah Glue",
-      "author_avatar": "https://cdn.discordapp.com/avatars/296652804909694976/7052809f8d17a18aba964856c2330ff7.webp?size=128",
-      "message_text": "Siitä jakoon uutta kovempaa teknoo",
-      "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_26.mp3?v=1797413403832",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1404380880364900425/1576061786912727042",
-      "posted_at": "2026-11-28T02:26:51.812Z",
-      "web_thumbs": 2,
-      "web_plays": 13,
-      "web_videos": 1,
-      "stats": {
-        "reactions": 5,
-        "comments": 0,
-        "thumbs": 2,
-        "plays": 13,
-        "videos": 1,
-        "raw_points": 375,
-        "penalty_base": 375,
-        "multiplier": 2.25,
-        "is_newcomer": false,
-        "effective_age": 19
-      },
-      "previous_rank": 26,
-      "score": 498.7,
-      "rank": 26
     },
     {
       "id": "spotify-1tbrnbkKNCy1ba6A6icUpv",
@@ -799,10 +770,39 @@
         "penalty_base": 104,
         "multiplier": 1.35,
         "is_newcomer": false,
-        "effective_age": 17.1
+        "effective_age": 18
       },
       "previous_rank": 27,
-      "score": 496.6,
+      "score": 479.4,
+      "rank": 26
+    },
+    {
+      "id": "1576061786912727042",
+      "song_title": "Jonah Glue - Feel The Bass",
+      "author": "Jonah Glue",
+      "author_avatar": "https://cdn.discordapp.com/avatars/296652804909694976/7052809f8d17a18aba964856c2330ff7.webp?size=128",
+      "message_text": "Siitä jakoon uutta kovempaa teknoo",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_27.mp3?v=1797553797665",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1404380880364900425/1576061786912727042",
+      "posted_at": "2026-11-28T02:26:51.812Z",
+      "web_thumbs": 2,
+      "web_plays": 13,
+      "web_videos": 1,
+      "stats": {
+        "reactions": 5,
+        "comments": 0,
+        "thumbs": 2,
+        "plays": 13,
+        "videos": 1,
+        "raw_points": 375,
+        "penalty_base": 375,
+        "multiplier": 2.25,
+        "is_newcomer": false,
+        "effective_age": 19.9
+      },
+      "previous_rank": 26,
+      "score": 470,
       "rank": 27
     },
     {
@@ -829,41 +829,11 @@
         "penalty_base": 134,
         "multiplier": 1.45,
         "is_newcomer": false,
-        "effective_age": 20.1
-      },
-      "previous_rank": 29,
-      "score": 451,
-      "rank": 28
-    },
-    {
-      "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
-      "song_title": "VTRAC - Anthelion",
-      "author": "VTRAC",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273fdb39e2ba6becc4284b41c2c",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
-      "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
-      "posted_at": "2026-11-28T00:00:00.000Z",
-      "web_thumbs": 23,
-      "web_plays": 8,
-      "web_videos": 2,
-      "positionBonus": 1,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 23,
-        "plays": 8,
-        "videos": 2,
-        "raw_points": 463.5,
-        "penalty_base": 537,
-        "multiplier": 2.79,
-        "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 21
       },
       "previous_rank": 28,
-      "score": 446.1,
-      "rank": 29
+      "score": 432.5,
+      "rank": 28
     },
     {
       "id": "spotify-3ryWq7kHDbdcgx502JnyqB",
@@ -889,10 +859,40 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 20.1
+        "effective_age": 21
       },
       "previous_rank": 30,
-      "score": 440,
+      "score": 423.2,
+      "rank": 29
+    },
+    {
+      "id": "spotify-6WRGlu1QkGbhBgxFuStFtz",
+      "song_title": "VTRAC - Anthelion",
+      "author": "VTRAC",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273fdb39e2ba6becc4284b41c2c",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
+      "discord_url": "https://open.spotify.com/track/6WRGlu1QkGbhBgxFuStFtz",
+      "posted_at": "2026-11-28T00:00:00.000Z",
+      "web_thumbs": 23,
+      "web_plays": 8,
+      "web_videos": 2,
+      "positionBonus": 1,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 23,
+        "plays": 8,
+        "videos": 2,
+        "raw_points": 463.5,
+        "penalty_base": 537,
+        "multiplier": 2.79,
+        "is_newcomer": false,
+        "effective_age": 20
+      },
+      "previous_rank": 29,
+      "score": 410.4,
       "rank": 30
     }
   ]
