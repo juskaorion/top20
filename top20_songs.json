@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T01:20:43.161Z",
+  "last_updated": "2026-12-24T01:25:19.105Z",
   "top_songs": [
     {
       "id": "1583462697280872522",
@@ -7,57 +7,28 @@
       "author": "expacednb",
       "author_avatar": "https://cdn.discordapp.com/avatars/203618459081375744/1f50265148492992056103d30d394076.webp?size=128",
       "message_text": "",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1583462697368817715/Joulupukki_Matkaan_Jo_Kay_Expace_VS_Junkkataxi_Mayhem_EDIT.wav?ex=6b2c68ce&is=6b2b174e&hm=2c509c84c0c5413bd6d4edf4bec38f383361cc7b33deacd13bdd33354d9ea1d9&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_1.mp3?v=1798075491191",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583462697280872522",
       "posted_at": "2026-12-18T12:35:26.346Z",
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
       "stats": {
-        "reactions": 7,
+        "reactions": 8,
         "comments": 0,
         "thumbs": 0,
         "plays": 0,
         "videos": 0,
-        "raw_points": 52.5,
-        "penalty_base": 52.5,
-        "multiplier": 1.18,
+        "raw_points": 60,
+        "penalty_base": 60,
+        "multiplier": 1.2,
         "is_newcomer": true,
-        "effective_age": 1.5
+        "effective_age": 2.5
       },
       "previous_rank": 1,
-      "score": 828.2,
+      "score": 818.9,
       "rank": 1
-    },
-    {
-      "id": "1583410416590131361",
-      "song_title": "Manuel - Gas Gas Gas (Expace & Junkkataxi Bootleg)",
-      "author": "Manuel",
-      "author_avatar": "https://cdn.discordapp.com/avatars/242618192386588672/00b20c00d603474cca6b20345b04c744.webp?size=128",
-      "message_text": "hanaa säättän t. expace ja junkkataxi",
-      "audio_type": "drive_file",
-      "audio_url": "https://drive.google.com/file/d/1JRiIyxijGIcnuEpGSKE19JXNTTu-ofBR",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583410416590131361",
-      "posted_at": "2026-12-18T09:07:41.658Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "stats": {
-        "reactions": 5,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 37.5,
-        "penalty_base": 37.5,
-        "multiplier": 1.13,
-        "is_newcomer": true,
-        "effective_age": 1.7
-      },
-      "previous_rank": 2,
-      "score": 812.1,
-      "rank": 2
     },
     {
       "id": "1584769767099867236",
@@ -65,8 +36,8 @@
       "author": "Isac Elliot",
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "laiteaan ny tääki, joulu ei oo pihtailun aikaa",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1584769766764191914/Isac_Elliot_-_Tribute_Megamix_justpikee_Edit_Transition_74-132_BPM.mp3?ex=6b2be41b&is=6b2a929b&hm=64206d6b549a80dfe4343684d29c72bfd91715db76de3eaadefd070d6df2a14a&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_2.mp3?v=1798075493257",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1584769767099867236",
       "posted_at": "2026-12-22T03:09:16.075Z",
       "web_thumbs": 0,
@@ -84,9 +55,9 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 3,
       "score": 800,
-      "rank": 3
+      "rank": 2
     },
     {
       "id": "1584767957395963915",
@@ -94,8 +65,8 @@
       "author": "Central Cee",
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1584767956934463488/Central_Cee_-_Doja_Everybody_Is_Gay_justpikee_Remix.mp3?ex=6b2be26c&is=6b2a90ec&hm=11c4e009a29c5fd895f51c26b81e37871e7572235bea8eb8b976e69a6b53b609&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_3.mp3?v=1798075495104",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1584767957395963915",
       "posted_at": "2026-12-22T03:02:04.608Z",
       "web_thumbs": 0,
@@ -113,9 +84,9 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 4,
       "score": 800,
-      "rank": 4
+      "rank": 3
     },
     {
       "id": "1584766783397695671",
@@ -123,8 +94,8 @@
       "author": "OLGA x Jennifer Lopez",
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1584766783347368036/OLGA_x_Jennifer_Lopez_-_JLO_on_Kansallisaarre_justpikee_Mashup.mp3?ex=6b2be154&is=6b2a8fd4&hm=e65c52b044be8661eb765f2b3585b3296b4dea7fe9ca683cc0c705629aebd919&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_4.mp3?v=1798075497022",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1584766783397695671",
       "posted_at": "2026-12-22T02:57:24.705Z",
       "web_thumbs": 0,
@@ -142,9 +113,67 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 5,
       "score": 800,
+      "rank": 4
+    },
+    {
+      "id": "1583410416590131361",
+      "song_title": "Manuel - Gas Gas Gas (Expace & Junkkataxi Bootleg)",
+      "author": "Manuel",
+      "author_avatar": "https://cdn.discordapp.com/avatars/242618192386588672/00b20c00d603474cca6b20345b04c744.webp?size=128",
+      "message_text": "hanaa säättän t. expace ja junkkataxi",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_5.mp3?v=1798075505742",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583410416590131361",
+      "posted_at": "2026-12-18T09:07:41.658Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "stats": {
+        "reactions": 5,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 37.5,
+        "penalty_base": 37.5,
+        "multiplier": 1.13,
+        "is_newcomer": true,
+        "effective_age": 2.7
+      },
+      "previous_rank": 2,
+      "score": 796.8,
       "rank": 5
+    },
+    {
+      "id": "1583462856127680664",
+      "song_title": "Expace - Joulupukki Matkaan Jo Käy (Expace VS Junkkataxi Mayhem EDIT)",
+      "author": "Expace",
+      "author_avatar": "https://cdn.discordapp.com/avatars/203618459081375744/1f50265148492992056103d30d394076.webp?size=128",
+      "message_text": "",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_6.mp3?v=1798075513099",
+      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583462856127680664",
+      "posted_at": "2026-12-18T12:36:04.218Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 2.5
+      },
+      "previous_rank": 10,
+      "score": 765.8,
+      "rank": 6
     },
     {
       "id": "spotify-42K35qY4uo82y31UJStfCh",
@@ -170,11 +199,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 2.1
+        "effective_age": 6.1
       },
-      "previous_rank": null,
-      "score": 792.2,
-      "rank": 6
+      "previous_rank": 6,
+      "score": 738.2,
+      "rank": 7
+    },
+    {
+      "id": "spotify-7KWy2yehMiMCkkxmO1Uz89",
+      "song_title": "DJ FKU - MONTAGEM DEGELO",
+      "author": "DJ FKU",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2737616d7c4f14644a77049bcd6",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
+      "discord_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 20,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 6.1
+      },
+      "previous_rank": 9,
+      "score": 738.2,
+      "rank": 8
     },
     {
       "id": "spotify-4sag6ZFaf6PaR4wkvwZp1B",
@@ -189,7 +248,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 19,
+      "positionBonus": 18,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -200,11 +259,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 2.1
+        "effective_age": 6.1
       },
-      "previous_rank": 6,
-      "score": 791.2,
-      "rank": 7
+      "previous_rank": 7,
+      "score": 736.2,
+      "rank": 9
     },
     {
       "id": "spotify-6earDjj2UyzVBUu6R1OvBZ",
@@ -230,100 +289,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 2.1
+        "effective_age": 6.1
       },
-      "previous_rank": 3,
-      "score": 789.2,
-      "rank": 8
-    },
-    {
-      "id": "spotify-7KWy2yehMiMCkkxmO1Uz89",
-      "song_title": "DJ FKU - MONTAGEM DEGELO",
-      "author": "DJ FKU",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2737616d7c4f14644a77049bcd6",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
-      "discord_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
-      "posted_at": "2026-12-18T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 16,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 2.1
-      },
-      "previous_rank": 4,
-      "score": 788.2,
-      "rank": 9
-    },
-    {
-      "id": "1583462856127680664",
-      "song_title": "Expace - Joulupukki Matkaan Jo Käy (Expace VS Junkkataxi Mayhem EDIT)",
-      "author": "Expace",
-      "author_avatar": "https://cdn.discordapp.com/avatars/203618459081375744/1f50265148492992056103d30d394076.webp?size=128",
-      "message_text": "",
-      "audio_type": "soundcloud_link",
-      "audio_url": "https://on.soundcloud.com/xVxD5H7iPXy7bMgl9u",
-      "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583462856127680664",
-      "posted_at": "2026-12-18T12:36:04.218Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": true,
-        "effective_age": 1.5
-      },
-      "previous_rank": 5,
-      "score": 779.3,
+      "previous_rank": 8,
+      "score": 735.2,
       "rank": 10
-    },
-    {
-      "id": "spotify-4tlCcoO6WDMa2nPOjnuZIr",
-      "song_title": "Muffler - Superautodrome Two",
-      "author": "Muffler",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27332ffab2f910f96819cd44032",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
-      "discord_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
-      "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 5,
-      "web_videos": 1,
-      "positionBonus": 11,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 5,
-        "videos": 1,
-        "raw_points": 162.5,
-        "penalty_base": 162.5,
-        "multiplier": 1.54,
-        "is_newcomer": false,
-        "effective_age": 12.1
-      },
-      "previous_rank": 11,
-      "score": 622.6,
-      "rank": 11
     },
     {
       "id": "spotify-7afiJjPYJhQXjB2w8vMLNX",
@@ -349,41 +319,11 @@
         "penalty_base": 82,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
       "previous_rank": 12,
-      "score": 589.8,
-      "rank": 12
-    },
-    {
-      "id": "spotify-3zxo8IyJLPmgQ4EwbTuhL0",
-      "song_title": "Joysic, Lazz, Sam Heselwood - Find Me",
-      "author": "Joysic, Lazz, Sam Heselwood",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273d00f431283f664cabed42419",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
-      "discord_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
-      "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 18,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 12.1
-      },
-      "previous_rank": 13,
-      "score": 555.2,
-      "rank": 13
+      "score": 572.5,
+      "rank": 11
     },
     {
       "id": "spotify-1qE7cbKvs6LxNN3lqGov8n",
@@ -394,6 +334,66 @@
       "audio_type": "spotify_link",
       "audio_url": "https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n",
       "discord_url": "https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n",
+      "posted_at": "2026-12-11T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 19,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 13.1
+      },
+      "previous_rank": 14,
+      "score": 542.7,
+      "rank": 12
+    },
+    {
+      "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
+      "song_title": "DeejaVu - So Into You",
+      "author": "DeejaVu",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27336ba0a86eb2346d2f18e554c",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "discord_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "posted_at": "2026-12-11T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 16,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 13.1
+      },
+      "previous_rank": 15,
+      "score": 539.7,
+      "rank": 13
+    },
+    {
+      "id": "spotify-3zxo8IyJLPmgQ4EwbTuhL0",
+      "song_title": "Joysic, Lazz, Sam Heselwood - Find Me",
+      "author": "Joysic, Lazz, Sam Heselwood",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273d00f431283f664cabed42419",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
+      "discord_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -409,21 +409,21 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
-      "previous_rank": 10,
-      "score": 552.2,
+      "previous_rank": 13,
+      "score": 538.7,
       "rank": 14
     },
     {
-      "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
-      "song_title": "DeejaVu - So Into You",
-      "author": "DeejaVu",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27336ba0a86eb2346d2f18e554c",
+      "id": "spotify-1THLnbeW8oIueN0oSxkFfj",
+      "song_title": "EBEN - No Regrets",
+      "author": "EBEN",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27378082638cbd7095dbe98fe81",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
-      "discord_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "audio_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
+      "discord_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -439,26 +439,26 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
-      "previous_rank": 15,
-      "score": 551.2,
+      "previous_rank": 16,
+      "score": 537.7,
       "rank": 15
     },
     {
-      "id": "spotify-1THLnbeW8oIueN0oSxkFfj",
-      "song_title": "EBEN - No Regrets",
-      "author": "EBEN",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27378082638cbd7095dbe98fe81",
+      "id": "spotify-4tlCcoO6WDMa2nPOjnuZIr",
+      "song_title": "Muffler - Superautodrome Two",
+      "author": "Muffler",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27332ffab2f910f96819cd44032",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
-      "discord_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
+      "audio_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
+      "discord_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 12,
+      "positionBonus": 13,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -469,10 +469,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
-      "previous_rank": 14,
-      "score": 549.2,
+      "previous_rank": 11,
+      "score": 536.7,
       "rank": 16
     },
     {
@@ -488,7 +488,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 11,
+      "positionBonus": 9,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -499,10 +499,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
-      "previous_rank": 8,
-      "score": 548.2,
+      "previous_rank": 17,
+      "score": 532.7,
       "rank": 17
     },
     {
@@ -511,8 +511,8 @@
       "author": "Pjanoota Ihmisten Edessä",
       "author_avatar": "https://cdn.discordapp.com/avatars/399616373065515009/c78e78accbf24971d249367c79ce1ae4.webp?size=128",
       "message_text": "Sen verran tullu loistekalan homoilu versiota soitettua dj keikoilla että kyllä se homous vihdoinkin iski tähänkin Eric Prydz fanaatikkoon että piti mennä näin sitten tekeen, joten pistetääs jakoon 😄 Toki en tiedä onko jo aikaisemmin tehty",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1580841383684603944/Pjanoota_Ihmisten_Edessa_-_Eric_Prydz_X_Jenni_Vartiainen_Tom_Flek_mashup.mp3?ex=6b2c1a04&is=6b2ac884&hm=3567ec7d04d8a2c4da96e90f59a8ca3dc62518c1f40844bc0f4e13ed1efc936d&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_18.mp3?v=1798075515425",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580841383965499513",
       "posted_at": "2026-12-11T06:59:16.550Z",
       "web_thumbs": 0,
@@ -528,10 +528,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 11.8
+        "effective_age": 12.8
       },
-      "previous_rank": 7,
-      "score": 541.2,
+      "previous_rank": 18,
+      "score": 527.6,
       "rank": 18
     },
     {
@@ -540,8 +540,8 @@
       "author": "Carly Rae Jepsen",
       "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
       "message_text": "GTA:ta täältäkin. Viime viikon kotimaan katsauksesta tuttua.",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1580648693357346956/Carly_Rae_Jepsen_-_Run_Away_With_Me_Jays_GTA_Remix.mp3?ex=6b2c0f4f&is=6b2abdcf&hm=bf50b7adfc8feba356fe902f88df2cf378b57e4464899a45cae26e2a06217426&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_19.mp3?v=1798075517238",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580648693764333680",
       "posted_at": "2026-12-10T18:13:35.626Z",
       "web_thumbs": 0,
@@ -557,10 +557,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.3
+        "effective_age": 13.3
       },
-      "previous_rank": 9,
-      "score": 534,
+      "previous_rank": 19,
+      "score": 520.5,
       "rank": 19
     },
     {
@@ -576,7 +576,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 10,
+      "positionBonus": 12,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -587,10 +587,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 17,
-      "score": 520.2,
+      "previous_rank": 20,
+      "score": 508.7,
       "rank": 20
     },
     {
@@ -606,7 +606,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 9,
+      "positionBonus": 7,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -617,10 +617,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 16,
-      "score": 519.2,
+      "previous_rank": 21,
+      "score": 503.7,
       "rank": 21
     },
     {
@@ -647,10 +647,10 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 21,
-      "score": 475,
+      "previous_rank": 22,
+      "score": 457.3,
       "rank": 22
     },
     {
@@ -677,10 +677,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 24,
-      "score": 464.5,
+      "previous_rank": 23,
+      "score": 448.2,
       "rank": 23
     },
     {
@@ -707,10 +707,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 25,
-      "score": 462.7,
+      "previous_rank": 24,
+      "score": 448.2,
       "rank": 24
     },
     {
@@ -726,7 +726,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 13,
+      "positionBonus": 11,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -737,11 +737,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 28,
-      "score": 455.7,
+      "previous_rank": 25,
+      "score": 440.2,
       "rank": 25
+    },
+    {
+      "id": "spotify-3Htt6o7IRv4HqRn1LrumIQ",
+      "song_title": "Freestyle Man - Vorbeiflug",
+      "author": "Freestyle Man",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e28708e1dbd5020cd32f45cf",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "discord_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "posted_at": "2026-12-04T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 10,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 20.1
+      },
+      "previous_rank": 27,
+      "score": 439.2,
+      "rank": 26
     },
     {
       "id": "1578330591932448949",
@@ -749,8 +779,8 @@
       "author": "megabossi",
       "author_avatar": "https://cdn.discordapp.com/avatars/193373550533541898/a775e420d662e76d1118867e030d4893.webp?size=128",
       "message_text": "Tuli kaiveltua vanhoja juttuja mitä tehny ja tuli vastaan vähän raffimpaa kamaa 😅 Mietin jos joku haluu pistää pyörimään ja nojata pikkasen GTA haippiin nii tässä on mun yhteen toiseen battleen tekemä San Andreas themen flippaus 🤣 on aika karhee ja viimeistelemätön mutta potkii ainaki",
-      "audio_type": "discord_attachment",
-      "audio_url": "https://cdn.discordapp.com/attachments/1177157041165434910/1578330591512764566/HEMAN_bigmoney_season3_VIDEOPELI.wav?ex=6b2c3228&is=6b2ae0a8&hm=5e7665831bd59ef49d1b19224fb44ff67c1ebe9e7d7a09eff6b5a92e8ecbd2a2&",
+      "audio_type": "secure_clip",
+      "audio_url": "https://www.djorion.fi/top20//rank_27.mp3?v=1798075519104",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1578330591932448949",
       "posted_at": "2026-12-04T08:42:17.081Z",
       "web_thumbs": 0,
@@ -766,21 +796,21 @@
         "penalty_base": 37.5,
         "multiplier": 1.13,
         "is_newcomer": false,
-        "effective_age": 18.7
+        "effective_age": 19.7
       },
       "previous_rank": 26,
-      "score": 453.6,
-      "rank": 26
+      "score": 438.4,
+      "rank": 27
     },
     {
-      "id": "spotify-3Htt6o7IRv4HqRn1LrumIQ",
-      "song_title": "Freestyle Man - Vorbeiflug",
-      "author": "Freestyle Man",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e28708e1dbd5020cd32f45cf",
+      "id": "spotify-4KEJd2As7rAGidJhDqRV3w",
+      "song_title": "Digital Mindz - Liminality",
+      "author": "Digital Mindz",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731d569644ef0a8169b0856584",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
-      "discord_url": "https://open.spotify.com/track/3Htt6o7IRv4HqRn1LrumIQ",
+      "audio_url": "https://open.spotify.com/track/4KEJd2As7rAGidJhDqRV3w",
+      "discord_url": "https://open.spotify.com/track/4KEJd2As7rAGidJhDqRV3w",
       "posted_at": "2026-12-04T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -796,11 +826,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 23,
-      "score": 450.7,
-      "rank": 27
+      "previous_rank": 29,
+      "score": 437.2,
+      "rank": 28
     },
     {
       "id": "spotify-6jYxpGOlI8hVMx3sftqgCE",
@@ -811,36 +841,6 @@
       "audio_type": "spotify_link",
       "audio_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
       "discord_url": "https://open.spotify.com/track/6jYxpGOlI8hVMx3sftqgCE",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 7,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 19.1
-      },
-      "previous_rank": 22,
-      "score": 449.7,
-      "rank": 28
-    },
-    {
-      "id": "spotify-4KEJd2As7rAGidJhDqRV3w",
-      "song_title": "Digital Mindz - Liminality",
-      "author": "Digital Mindz",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731d569644ef0a8169b0856584",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/4KEJd2As7rAGidJhDqRV3w",
-      "discord_url": "https://open.spotify.com/track/4KEJd2As7rAGidJhDqRV3w",
       "posted_at": "2026-12-04T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -856,26 +856,26 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 27,
-      "score": 448.7,
+      "previous_rank": 28,
+      "score": 435.2,
       "rank": 29
     },
     {
-      "id": "spotify-0ZObwPzkbW2CPvFuuzQHI8",
-      "song_title": "Anders Northwell - Tekniska",
-      "author": "Anders Northwell",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9a9f0f81117bea1fe89f175",
+      "id": "spotify-6IxA3SQbVug9w0BGe7pLjj",
+      "song_title": "Gravik - Black Christmas",
+      "author": "Gravik",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27378965d640a3715abb2f4508b",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0ZObwPzkbW2CPvFuuzQHI8",
-      "discord_url": "https://open.spotify.com/track/0ZObwPzkbW2CPvFuuzQHI8",
+      "audio_url": "https://open.spotify.com/track/6IxA3SQbVug9w0BGe7pLjj",
+      "discord_url": "https://open.spotify.com/track/6IxA3SQbVug9w0BGe7pLjj",
       "posted_at": "2026-12-04T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 5,
+      "positionBonus": 4,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -886,10 +886,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 20,
-      "score": 447.7,
+      "previous_rank": null,
+      "score": 433.2,
       "rank": 30
     }
   ]
