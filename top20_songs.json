@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-30T01:52:40.942Z",
+  "last_updated": "2026-12-31T01:42:04.708Z",
   "top_songs": [
     {
-      "id": "spotify-491yHizNE6cJv1DtGj01Qv",
-      "song_title": "Kooma - Iris",
-      "author": "Kooma",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273844507f64d98dde5cd55f265",
+      "id": "spotify-3PtsQvG2rFkl5GWgePq4sq",
+      "song_title": "KUOKKA, WHOKNOWS, Dub & Drift - Waste Your Love",
+      "author": "KUOKKA, WHOKNOWS, Dub & Drift",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273d29cff4b129898f2f5e5ddb3",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/491yHizNE6cJv1DtGj01Qv",
-      "discord_url": "https://open.spotify.com/track/491yHizNE6cJv1DtGj01Qv",
-      "posted_at": "2026-12-25T00:00:00.000Z",
+      "audio_url": "https://open.spotify.com/track/3PtsQvG2rFkl5GWgePq4sq",
+      "discord_url": "https://open.spotify.com/track/3PtsQvG2rFkl5GWgePq4sq",
+      "posted_at": "2026-12-30T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
@@ -25,10 +25,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 2.1
+        "effective_age": 0
       },
       "previous_rank": null,
-      "score": 791.9,
+      "score": 820,
       "rank": 1
     },
     {
@@ -54,21 +54,21 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 0.6
+        "effective_age": 1.6
       },
-      "previous_rank": 4,
-      "score": 791.6,
+      "previous_rank": 2,
+      "score": 778.2,
       "rank": 2
     },
     {
-      "id": "spotify-37nzzIJ9vj5KeVI1xRmHD3",
-      "song_title": "Robbe, Blaze U, Eric Altair - Blow",
-      "author": "Robbe, Blaze U, Eric Altair",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273b83b512dd3cfc825da838fdd",
+      "id": "spotify-04K7LGu84R2mpAQF6Y47LC",
+      "song_title": "DJ Hollowbase - Emilia",
+      "author": "DJ Hollowbase",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27356d422dda11310d0900d667f",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/37nzzIJ9vj5KeVI1xRmHD3",
-      "discord_url": "https://open.spotify.com/track/37nzzIJ9vj5KeVI1xRmHD3",
+      "audio_url": "https://open.spotify.com/track/04K7LGu84R2mpAQF6Y47LC",
+      "discord_url": "https://open.spotify.com/track/04K7LGu84R2mpAQF6Y47LC",
       "posted_at": "2026-12-25T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -84,21 +84,21 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 2.1
+        "effective_age": 6.1
       },
-      "previous_rank": 3,
-      "score": 790.9,
+      "previous_rank": 4,
+      "score": 737,
       "rank": 3
     },
     {
-      "id": "spotify-04K7LGu84R2mpAQF6Y47LC",
-      "song_title": "DJ Hollowbase - Emilia",
-      "author": "DJ Hollowbase",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27356d422dda11310d0900d667f",
+      "id": "spotify-37nzzIJ9vj5KeVI1xRmHD3",
+      "song_title": "Robbe, Blaze U, Eric Altair - Blow",
+      "author": "Robbe, Blaze U, Eric Altair",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273b83b512dd3cfc825da838fdd",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/04K7LGu84R2mpAQF6Y47LC",
-      "discord_url": "https://open.spotify.com/track/04K7LGu84R2mpAQF6Y47LC",
+      "audio_url": "https://open.spotify.com/track/37nzzIJ9vj5KeVI1xRmHD3",
+      "discord_url": "https://open.spotify.com/track/37nzzIJ9vj5KeVI1xRmHD3",
       "posted_at": "2026-12-25T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -114,11 +114,71 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": true,
-        "effective_age": 2.1
+        "effective_age": 6.1
       },
-      "previous_rank": 2,
-      "score": 789.9,
+      "previous_rank": 3,
+      "score": 736,
       "rank": 4
+    },
+    {
+      "id": "spotify-491yHizNE6cJv1DtGj01Qv",
+      "song_title": "Kooma - Iris",
+      "author": "Kooma",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273844507f64d98dde5cd55f265",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/491yHizNE6cJv1DtGj01Qv",
+      "discord_url": "https://open.spotify.com/track/491yHizNE6cJv1DtGj01Qv",
+      "posted_at": "2026-12-25T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 16,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": true,
+        "effective_age": 6.1
+      },
+      "previous_rank": 1,
+      "score": 734,
+      "rank": 5
+    },
+    {
+      "id": "spotify-24TM4J5JwDXpy16mbLPtet",
+      "song_title": "Miia Solar - Come On!",
+      "author": "Miia Solar",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731643c455ace768fa34fb8134",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/24TM4J5JwDXpy16mbLPtet",
+      "discord_url": "https://open.spotify.com/track/24TM4J5JwDXpy16mbLPtet",
+      "posted_at": "2026-12-22T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 15,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 9.1
+      },
+      "previous_rank": 6,
+      "score": 592.5,
+      "rank": 6
     },
     {
       "id": "spotify-6earDjj2UyzVBUu6R1OvBZ",
@@ -144,41 +204,11 @@
         "penalty_base": 123,
         "multiplier": 1.41,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
-      "previous_rank": 9,
-      "score": 610.1,
-      "rank": 5
-    },
-    {
-      "id": "spotify-24TM4J5JwDXpy16mbLPtet",
-      "song_title": "Miia Solar - Come On!",
-      "author": "Miia Solar",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2731643c455ace768fa34fb8134",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/24TM4J5JwDXpy16mbLPtet",
-      "discord_url": "https://open.spotify.com/track/24TM4J5JwDXpy16mbLPtet",
-      "posted_at": "2026-12-22T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 17,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 8.1
-      },
-      "previous_rank": 10,
-      "score": 607.9,
-      "rank": 6
+      "previous_rank": 5,
+      "score": 591.2,
+      "rank": 7
     },
     {
       "id": "1584767957395963915",
@@ -187,7 +217,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_7.mp3?v=1798515678247",
+      "audio_url": "https://www.djorion.fi/top20//rank_8.mp3?v=1798681291748",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1584767957395963915",
       "posted_at": "2026-12-22T03:02:04.608Z",
       "web_thumbs": 0,
@@ -203,11 +233,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 8
+        "effective_age": 8.9
       },
       "previous_rank": 7,
-      "score": 592.7,
-      "rank": 7
+      "score": 579.3,
+      "rank": 8
     },
     {
       "id": "1584769767099867236",
@@ -216,7 +246,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "laiteaan ny tääki, joulu ei oo pihtailun aikaa",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_8.mp3?v=1798515680285",
+      "audio_url": "https://www.djorion.fi/top20//rank_9.mp3?v=1798681294440",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1584769767099867236",
       "posted_at": "2026-12-22T03:09:16.075Z",
       "web_thumbs": 0,
@@ -232,11 +262,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 7.9
+        "effective_age": 8.9
       },
       "previous_rank": 8,
-      "score": 592.7,
-      "rank": 8
+      "score": 579.3,
+      "rank": 9
     },
     {
       "id": "1584766783397695671",
@@ -245,7 +275,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/309372416088473600/877143fa457752db7ef8fbebc1c0e5be.webp?size=128",
       "message_text": "",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_9.mp3?v=1798595531040",
+      "audio_url": "https://www.djorion.fi/top20//rank_10.mp3?v=1798681296928",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1584766783397695671",
       "posted_at": "2026-12-22T02:57:24.705Z",
       "web_thumbs": 0,
@@ -261,11 +291,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 8
+        "effective_age": 8.9
       },
-      "previous_rank": 6,
-      "score": 592.6,
-      "rank": 9
+      "previous_rank": 9,
+      "score": 579.2,
+      "rank": 10
     },
     {
       "id": "1583462697280872522",
@@ -274,7 +304,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/203618459081375744/1f50265148492992056103d30d394076.webp?size=128",
       "message_text": "",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_10.mp3?v=1798595535690",
+      "audio_url": "https://www.djorion.fi/top20//rank_11.mp3?v=1798681300357",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583462697280872522",
       "posted_at": "2026-12-18T12:35:26.346Z",
       "web_thumbs": 0,
@@ -290,11 +320,11 @@
         "penalty_base": 60,
         "multiplier": 1.2,
         "is_newcomer": false,
-        "effective_age": 11.6
+        "effective_age": 12.5
       },
-      "previous_rank": 1,
-      "score": 572.8,
-      "rank": 10
+      "previous_rank": 10,
+      "score": 556.8,
+      "rank": 11
     },
     {
       "id": "1583410416590131361",
@@ -303,7 +333,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/242618192386588672/00b20c00d603474cca6b20345b04c744.webp?size=128",
       "message_text": "hanaa säättän t. expace ja junkkataxi",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_11.mp3?v=1798595546356",
+      "audio_url": "https://www.djorion.fi/top20//rank_12.mp3?v=1798681311876",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583410416590131361",
       "posted_at": "2026-12-18T09:07:41.658Z",
       "web_thumbs": 0,
@@ -319,11 +349,41 @@
         "penalty_base": 37.5,
         "multiplier": 1.13,
         "is_newcomer": false,
-        "effective_age": 11.7
+        "effective_age": 12.7
       },
-      "previous_rank": 5,
-      "score": 559.8,
-      "rank": 11
+      "previous_rank": 11,
+      "score": 544.8,
+      "rank": 12
+    },
+    {
+      "id": "spotify-4sag6ZFaf6PaR4wkvwZp1B",
+      "song_title": "KLASS, BL Official - Yeah! - BL Official Remix",
+      "author": "KLASS, BL Official",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273a50547c2819fdf52f69f6e48",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/4sag6ZFaf6PaR4wkvwZp1B",
+      "discord_url": "https://open.spotify.com/track/4sag6ZFaf6PaR4wkvwZp1B",
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 17,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 13.1
+      },
+      "previous_rank": 13,
+      "score": 540.5,
+      "rank": 13
     },
     {
       "id": "spotify-27tl4Dh0yVRXrEOODNqud2",
@@ -349,70 +409,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.1
-      },
-      "previous_rank": 14,
-      "score": 552.9,
-      "rank": 12
-    },
-    {
-      "id": "spotify-4sag6ZFaf6PaR4wkvwZp1B",
-      "song_title": "KLASS, BL Official - Yeah! - BL Official Remix",
-      "author": "KLASS, BL Official",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273a50547c2819fdf52f69f6e48",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/4sag6ZFaf6PaR4wkvwZp1B",
-      "discord_url": "https://open.spotify.com/track/4sag6ZFaf6PaR4wkvwZp1B",
-      "posted_at": "2026-12-18T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 15,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 12.1
-      },
-      "previous_rank": 13,
-      "score": 551.9,
-      "rank": 13
-    },
-    {
-      "id": "spotify-7KWy2yehMiMCkkxmO1Uz89",
-      "song_title": "DJ FKU - MONTAGEM DEGELO",
-      "author": "DJ FKU",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2737616d7c4f14644a77049bcd6",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
-      "discord_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
-      "posted_at": "2026-12-18T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 13,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
       "previous_rank": 12,
-      "score": 549.9,
+      "score": 539.5,
       "rank": 14
     },
     {
@@ -439,11 +439,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 12.1
+        "effective_age": 13.1
       },
       "previous_rank": 15,
-      "score": 548.9,
+      "score": 535.5,
       "rank": 15
+    },
+    {
+      "id": "spotify-7KWy2yehMiMCkkxmO1Uz89",
+      "song_title": "DJ FKU - MONTAGEM DEGELO",
+      "author": "DJ FKU",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2737616d7c4f14644a77049bcd6",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
+      "discord_url": "https://open.spotify.com/track/7KWy2yehMiMCkkxmO1Uz89",
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 11,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 13.1
+      },
+      "previous_rank": 14,
+      "score": 534.5,
+      "rank": 16
     },
     {
       "id": "1583462856127680664",
@@ -452,7 +482,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/203618459081375744/1f50265148492992056103d30d394076.webp?size=128",
       "message_text": "",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_16.mp3?v=1798595555498",
+      "audio_url": "https://www.djorion.fi/top20//rank_17.mp3?v=1798681319760",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583462856127680664",
       "posted_at": "2026-12-18T12:36:04.218Z",
       "web_thumbs": 0,
@@ -468,40 +498,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 11.6
+        "effective_age": 12.5
       },
-      "previous_rank": 11,
-      "score": 544,
-      "rank": 16
-    },
-    {
-      "id": "spotify-4tlCcoO6WDMa2nPOjnuZIr",
-      "song_title": "Muffler - Superautodrome Two",
-      "author": "Muffler",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27332ffab2f910f96819cd44032",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
-      "discord_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
-      "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 5,
-      "web_videos": 1,
-      "positionBonus": 14,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 5,
-        "videos": 1,
-        "raw_points": 162.5,
-        "penalty_base": 162.5,
-        "multiplier": 1.54,
-        "is_newcomer": false,
-        "effective_age": 19.1
-      },
-      "previous_rank": 19,
-      "score": 479.4,
+      "previous_rank": 16,
+      "score": 530.6,
       "rank": 17
     },
     {
@@ -528,10 +528,10 @@
         "penalty_base": 82,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 20,
-      "score": 469.1,
+      "previous_rank": 18,
+      "score": 452,
       "rank": 18
     },
     {
@@ -558,11 +558,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 21,
-      "score": 456.4,
+      "previous_rank": 19,
+      "score": 443,
       "rank": 19
+    },
+    {
+      "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
+      "song_title": "DeejaVu - So Into You",
+      "author": "DeejaVu",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27336ba0a86eb2346d2f18e554c",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "discord_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "posted_at": "2026-12-11T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 13,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 20.1
+      },
+      "previous_rank": 23,
+      "score": 442,
+      "rank": 20
     },
     {
       "id": "spotify-1qE7cbKvs6LxNN3lqGov8n",
@@ -577,7 +607,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 11,
+      "positionBonus": 12,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -588,11 +618,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 18,
-      "score": 453.4,
-      "rank": 20
+      "previous_rank": 20,
+      "score": 441,
+      "rank": 21
     },
     {
       "id": "spotify-1THLnbeW8oIueN0oSxkFfj",
@@ -603,36 +633,6 @@
       "audio_type": "spotify_link",
       "audio_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
       "discord_url": "https://open.spotify.com/track/1THLnbeW8oIueN0oSxkFfj",
-      "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 10,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 19.1
-      },
-      "previous_rank": 22,
-      "score": 452.4,
-      "rank": 21
-    },
-    {
-      "id": "spotify-13O74YOdYnXC63WotSDLkw",
-      "song_title": "Rony Rex, Alien - BDSM",
-      "author": "Rony Rex, Alien",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2736bd9404efa8cd0196edde882",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
-      "discord_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
@@ -648,26 +648,26 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 16,
-      "score": 451.4,
+      "previous_rank": 21,
+      "score": 438,
       "rank": 22
     },
     {
-      "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
-      "song_title": "DeejaVu - So Into You",
-      "author": "DeejaVu",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27336ba0a86eb2346d2f18e554c",
+      "id": "spotify-4tlCcoO6WDMa2nPOjnuZIr",
+      "song_title": "Muffler - Superautodrome Two",
+      "author": "Muffler",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b27332ffab2f910f96819cd44032",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
-      "discord_url": "https://open.spotify.com/track/0Y65fZFvhEgXYYAtZAcEbg",
+      "audio_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
+      "discord_url": "https://open.spotify.com/track/4tlCcoO6WDMa2nPOjnuZIr",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 4,
+      "positionBonus": 7,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -678,11 +678,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.1
+        "effective_age": 20.1
       },
-      "previous_rank": 23,
-      "score": 446.4,
+      "previous_rank": 17,
+      "score": 436,
       "rank": 23
+    },
+    {
+      "id": "spotify-13O74YOdYnXC63WotSDLkw",
+      "song_title": "Rony Rex, Alien - BDSM",
+      "author": "Rony Rex, Alien",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2736bd9404efa8cd0196edde882",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "discord_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "posted_at": "2026-12-11T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 6,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 20.1
+      },
+      "previous_rank": 22,
+      "score": 435,
+      "rank": 24
     },
     {
       "id": "1580841383965499513",
@@ -691,7 +721,7 @@
       "author_avatar": "https://cdn.discordapp.com/avatars/399616373065515009/c78e78accbf24971d249367c79ce1ae4.webp?size=128",
       "message_text": "Sen verran tullu loistekalan homoilu versiota soitettua dj keikoilla että kyllä se homous vihdoinkin iski tähänkin Eric Prydz fanaatikkoon että piti mennä näin sitten tekeen, joten pistetääs jakoon 😄 Toki en tiedä onko jo aikaisemmin tehty",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_24.mp3?v=1798595558318",
+      "audio_url": "https://www.djorion.fi/top20//rank_25.mp3?v=1798681322457",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580841383965499513",
       "posted_at": "2026-12-11T06:59:16.550Z",
       "web_thumbs": 0,
@@ -707,11 +737,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 18.8
+        "effective_age": 19.8
       },
-      "previous_rank": 26,
-      "score": 446.4,
-      "rank": 24
+      "previous_rank": 24,
+      "score": 433,
+      "rank": 25
     },
     {
       "id": "1580648693764333680",
@@ -720,7 +750,7 @@
       "author_avatar": "https://cdn.discordapp.com/embed/avatars/4.png",
       "message_text": "GTA:ta täältäkin. Viime viikon kotimaan katsauksesta tuttua.",
       "audio_type": "secure_clip",
-      "audio_url": "https://www.djorion.fi/top20//rank_25.mp3?v=1798595560941",
+      "audio_url": "https://www.djorion.fi/top20//rank_26.mp3?v=1798681324708",
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1580648693764333680",
       "posted_at": "2026-12-10T18:13:35.626Z",
       "web_thumbs": 0,
@@ -736,11 +766,41 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 19.3
+        "effective_age": 20.3
       },
-      "previous_rank": 17,
-      "score": 439.2,
-      "rank": 25
+      "previous_rank": 25,
+      "score": 425.8,
+      "rank": 26
+    },
+    {
+      "id": "spotify-3ti97IA5mFNUtBDDtmPCl5",
+      "song_title": "Kasper G - Mistakes Breaks Mix - Edit",
+      "author": "Kasper G",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2734133ee8d0d3f0de679f33476",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/3ti97IA5mFNUtBDDtmPCl5",
+      "discord_url": "https://open.spotify.com/track/3ti97IA5mFNUtBDDtmPCl5",
+      "posted_at": "2026-12-09T00:00:00.000Z",
+      "web_thumbs": 0,
+      "web_plays": 0,
+      "web_videos": 0,
+      "positionBonus": 10,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 0,
+        "plays": 0,
+        "videos": 0,
+        "raw_points": 0,
+        "penalty_base": 0,
+        "multiplier": 1,
+        "is_newcomer": false,
+        "effective_age": 22.1
+      },
+      "previous_rank": 27,
+      "score": 412,
+      "rank": 27
     },
     {
       "id": "spotify-5wYir3d6YNNpx1UbxvUflI",
@@ -766,41 +826,11 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 24,
-      "score": 423.4,
-      "rank": 26
-    },
-    {
-      "id": "spotify-3ti97IA5mFNUtBDDtmPCl5",
-      "song_title": "Kasper G - Mistakes Breaks Mix - Edit",
-      "author": "Kasper G",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2734133ee8d0d3f0de679f33476",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3ti97IA5mFNUtBDDtmPCl5",
-      "discord_url": "https://open.spotify.com/track/3ti97IA5mFNUtBDDtmPCl5",
-      "posted_at": "2026-12-09T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 5,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 21.1
-      },
-      "previous_rank": 25,
-      "score": 420.4,
-      "rank": 27
+      "previous_rank": 26,
+      "score": 410,
+      "rank": 28
     },
     {
       "id": "spotify-6HhzlPsdmRUF3nfGLZj7c8",
@@ -826,40 +856,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 26.1
+        "effective_age": 27.1
       },
-      "previous_rank": 27,
-      "score": 361.4,
-      "rank": 28
-    },
-    {
-      "id": "spotify-7Bd8lmLrXQfGUky1FsZ6U7",
-      "song_title": "Elektronomia - Venom",
-      "author": "Elektronomia",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2738e60342e47c8ae261b426c23",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/7Bd8lmLrXQfGUky1FsZ6U7",
-      "discord_url": "https://open.spotify.com/track/7Bd8lmLrXQfGUky1FsZ6U7",
-      "posted_at": "2026-12-04T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 0,
-      "web_videos": 0,
-      "positionBonus": 7,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 0,
-        "videos": 0,
-        "raw_points": 0,
-        "penalty_base": 0,
-        "multiplier": 1,
-        "is_newcomer": false,
-        "effective_age": 26.1
-      },
-      "previous_rank": null,
-      "score": 354.9,
+      "previous_rank": 28,
+      "score": 347.1,
       "rank": 29
     },
     {
@@ -875,7 +875,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 6,
+      "positionBonus": 5,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -886,10 +886,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 26.1
+        "effective_age": 27.1
       },
-      "previous_rank": null,
-      "score": 353.9,
+      "previous_rank": 30,
+      "score": 339.5,
       "rank": 30
     }
   ]
