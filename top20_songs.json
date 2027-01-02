@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:54:23.478Z",
+  "last_updated": "2027-01-02T01:57:50.685Z",
   "top_songs": [
     {
       "id": "spotify-04K7LGu84R2mpAQF6Y47LC",
@@ -14,7 +14,7 @@
       "web_thumbs": 12,
       "web_plays": 7,
       "web_videos": 2,
-      "positionBonus": 14,
+      "positionBonus": 18,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -25,10 +25,10 @@
         "penalty_base": 395.5,
         "multiplier": 2.32,
         "is_newcomer": false,
-        "effective_age": 7.1
+        "effective_age": 8.1
       },
-      "previous_rank": 3,
-      "score": 887.9,
+      "previous_rank": 1,
+      "score": 860.6,
       "rank": 1
     },
     {
@@ -44,7 +44,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 19,
+      "positionBonus": 20,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -55,10 +55,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": true,
-        "effective_age": 0
+        "effective_age": 0.1
       },
-      "previous_rank": 1,
-      "score": 839.5,
+      "previous_rank": 2,
+      "score": 839.3,
       "rank": 2
     },
     {
@@ -86,7 +86,7 @@
         "is_newcomer": true,
         "effective_age": 0
       },
-      "previous_rank": null,
+      "previous_rank": 3,
       "score": 807.5,
       "rank": 3
     },
@@ -113,10 +113,10 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": true,
-        "effective_age": 2.6
+        "effective_age": 6.6
       },
-      "previous_rank": 2,
-      "score": 800.8,
+      "previous_rank": 4,
+      "score": 739.3,
       "rank": 4
     },
     {
@@ -130,22 +130,22 @@
       "discord_url": "https://discord.com/channels/1174754304758907002/1177157041165434910/1583462697280872522",
       "posted_at": "2026-12-18T12:35:26.346Z",
       "web_thumbs": 1,
-      "web_plays": 18,
+      "web_plays": 19,
       "web_videos": 3,
       "stats": {
         "reactions": 8,
         "comments": 0,
         "thumbs": 1,
-        "plays": 18,
+        "plays": 19,
         "videos": 3,
-        "raw_points": 614.5,
-        "penalty_base": 614.5,
-        "multiplier": 3.05,
+        "raw_points": 635,
+        "penalty_base": 635,
+        "multiplier": 3.12,
         "is_newcomer": false,
-        "effective_age": 13.6
+        "effective_age": 14.6
       },
-      "previous_rank": 11,
-      "score": 756.7,
+      "previous_rank": 5,
+      "score": 722.5,
       "rank": 5
     },
     {
@@ -161,7 +161,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 1,
-      "positionBonus": 20,
+      "positionBonus": 19,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -172,10 +172,10 @@
         "penalty_base": 80.5,
         "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 7.1
+        "effective_age": 8.1
       },
-      "previous_rank": 5,
-      "score": 679.3,
+      "previous_rank": 6,
+      "score": 661.1,
       "rank": 6
     },
     {
@@ -191,7 +191,7 @@
       "web_thumbs": 0,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 18,
+      "positionBonus": 16,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -202,10 +202,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 7.1
+        "effective_age": 8.1
       },
-      "previous_rank": 4,
-      "score": 664.3,
+      "previous_rank": 7,
+      "score": 646,
       "rank": 7
     },
     {
@@ -231,10 +231,10 @@
         "penalty_base": 123,
         "multiplier": 1.41,
         "is_newcomer": false,
-        "effective_age": 10
+        "effective_age": 11
       },
-      "previous_rank": 10,
-      "score": 633.5,
+      "previous_rank": 8,
+      "score": 614.4,
       "rank": 8
     },
     {
@@ -260,10 +260,10 @@
         "penalty_base": 287.5,
         "multiplier": 1.96,
         "is_newcomer": false,
-        "effective_age": 13.7
+        "effective_age": 14.7
       },
-      "previous_rank": 12,
-      "score": 625.3,
+      "previous_rank": 9,
+      "score": 598.8,
       "rank": 9
     },
     {
@@ -289,10 +289,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 10
+        "effective_age": 11
       },
-      "previous_rank": 8,
-      "score": 599.6,
+      "previous_rank": 10,
+      "score": 583.3,
       "rank": 10
     },
     {
@@ -318,10 +318,10 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 9.9
+        "effective_age": 11
       },
-      "previous_rank": 9,
-      "score": 588.4,
+      "previous_rank": 11,
+      "score": 573,
       "rank": 11
     },
     {
@@ -337,7 +337,7 @@
       "web_thumbs": 0,
       "web_plays": 0,
       "web_videos": 0,
-      "positionBonus": 15,
+      "positionBonus": 17,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -348,10 +348,10 @@
         "penalty_base": 0,
         "multiplier": 1,
         "is_newcomer": false,
-        "effective_age": 10.1
+        "effective_age": 11.1
       },
-      "previous_rank": 6,
-      "score": 578.9,
+      "previous_rank": 12,
+      "score": 567.4,
       "rank": 12
     },
     {
@@ -378,10 +378,10 @@
         "penalty_base": 134,
         "multiplier": 1.45,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 7,
-      "score": 576,
+      "previous_rank": 13,
+      "score": 556.5,
       "rank": 13
     },
     {
@@ -407,10 +407,10 @@
         "penalty_base": 127,
         "multiplier": 1.42,
         "is_newcomer": false,
-        "effective_age": 13.6
+        "effective_age": 14.6
       },
-      "previous_rank": 17,
-      "score": 566.6,
+      "previous_rank": 14,
+      "score": 547.3,
       "rank": 14
     },
     {
@@ -426,7 +426,7 @@
       "web_thumbs": 0,
       "web_plays": 3,
       "web_videos": 0,
-      "positionBonus": 11,
+      "positionBonus": 15,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -437,10 +437,10 @@
         "penalty_base": 61.5,
         "multiplier": 1.21,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 16,
-      "score": 543.5,
+      "previous_rank": 15,
+      "score": 531.2,
       "rank": 15
     },
     {
@@ -456,7 +456,7 @@
       "web_thumbs": 0,
       "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 17,
+      "positionBonus": 13,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -467,10 +467,10 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 13,
-      "score": 542,
+      "previous_rank": 16,
+      "score": 522.6,
       "rank": 16
     },
     {
@@ -497,10 +497,10 @@
         "penalty_base": 31.5,
         "multiplier": 1.1,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 14,
-      "score": 537.5,
+      "previous_rank": 17,
+      "score": 522.5,
       "rank": 17
     },
     {
@@ -527,70 +527,70 @@
         "penalty_base": 11,
         "multiplier": 1.04,
         "is_newcomer": false,
-        "effective_age": 14.1
+        "effective_age": 15.1
       },
-      "previous_rank": 15,
-      "score": 526,
+      "previous_rank": 18,
+      "score": 511.9,
       "rank": 18
     },
     {
-      "id": "spotify-13O74YOdYnXC63WotSDLkw",
-      "song_title": "Rony Rex, Alien - BDSM",
-      "author": "Rony Rex, Alien",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2736bd9404efa8cd0196edde882",
+      "id": "spotify-7afiJjPYJhQXjB2w8vMLNX",
+      "song_title": "Que$o, NossaMaikola, DJ FKU - MONTAGEM NUBLADO",
+      "author": "Que$o, NossaMaikola, DJ FKU",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9cd49ceb270c4052f93b3aa",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
-      "discord_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "audio_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
+      "discord_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
       "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 3,
-      "web_plays": 11,
-      "web_videos": 3,
-      "positionBonus": 10,
+      "web_thumbs": 0,
+      "web_plays": 4,
+      "web_videos": 0,
+      "positionBonus": 15,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 3,
-        "plays": 11,
-        "videos": 3,
-        "raw_points": 438.5,
-        "penalty_base": 438.5,
-        "multiplier": 2.46,
+        "thumbs": 0,
+        "plays": 4,
+        "videos": 0,
+        "raw_points": 82,
+        "penalty_base": 82,
+        "multiplier": 1.27,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 24,
-      "score": 448,
+      "previous_rank": 22,
+      "score": 417.4,
       "rank": 19
     },
     {
-      "id": "spotify-1qE7cbKvs6LxNN3lqGov8n",
-      "song_title": "metakomplex - Sweet Liberation",
-      "author": "metakomplex",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273398fff4a815bfa6bc4ed2993",
+      "id": "spotify-3zxo8IyJLPmgQ4EwbTuhL0",
+      "song_title": "Joysic, Lazz, Sam Heselwood - Find Me",
+      "author": "Joysic, Lazz, Sam Heselwood",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273d00f431283f664cabed42419",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n",
-      "discord_url": "https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n",
+      "audio_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
+      "discord_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
       "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 3,
-      "web_plays": 7,
+      "web_thumbs": 0,
+      "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 13,
+      "positionBonus": 14,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 3,
-        "plays": 7,
+        "thumbs": 0,
+        "plays": 2,
         "videos": 0,
-        "raw_points": 176.5,
-        "penalty_base": 176.5,
-        "multiplier": 1.59,
+        "raw_points": 41,
+        "penalty_base": 41,
+        "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 21,
-      "score": 437.5,
+      "previous_rank": 23,
+      "score": 416.2,
       "rank": 20
     },
     {
@@ -617,71 +617,41 @@
         "penalty_base": 162.5,
         "multiplier": 1.54,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 23,
-      "score": 435.8,
+      "previous_rank": 21,
+      "score": 414.9,
       "rank": 21
     },
     {
-      "id": "spotify-7afiJjPYJhQXjB2w8vMLNX",
-      "song_title": "Que$o, NossaMaikola, DJ FKU - MONTAGEM NUBLADO",
-      "author": "Que$o, NossaMaikola, DJ FKU",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273e9cd49ceb270c4052f93b3aa",
+      "id": "spotify-1qE7cbKvs6LxNN3lqGov8n",
+      "song_title": "metakomplex - Sweet Liberation",
+      "author": "metakomplex",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273398fff4a815bfa6bc4ed2993",
       "message_text": "",
       "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
-      "discord_url": "https://open.spotify.com/track/7afiJjPYJhQXjB2w8vMLNX",
+      "audio_url": "https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n",
+      "discord_url": "https://open.spotify.com/track/1qE7cbKvs6LxNN3lqGov8n",
       "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 4,
+      "web_thumbs": 3,
+      "web_plays": 7,
       "web_videos": 0,
-      "positionBonus": 15,
+      "positionBonus": 10,
       "stats": {
         "reactions": 0,
         "comments": 0,
-        "thumbs": 0,
-        "plays": 4,
+        "thumbs": 3,
+        "plays": 7,
         "videos": 0,
-        "raw_points": 82,
-        "penalty_base": 82,
-        "multiplier": 1.27,
+        "raw_points": 176.5,
+        "penalty_base": 176.5,
+        "multiplier": 1.59,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 18,
-      "score": 434.7,
+      "previous_rank": 20,
+      "score": 413,
       "rank": 22
-    },
-    {
-      "id": "spotify-3zxo8IyJLPmgQ4EwbTuhL0",
-      "song_title": "Joysic, Lazz, Sam Heselwood - Find Me",
-      "author": "Joysic, Lazz, Sam Heselwood",
-      "author_avatar": "https://i.scdn.co/image/ab67616d0000b273d00f431283f664cabed42419",
-      "message_text": "",
-      "audio_type": "spotify_link",
-      "audio_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
-      "discord_url": "https://open.spotify.com/track/3zxo8IyJLPmgQ4EwbTuhL0",
-      "posted_at": "2026-12-11T00:00:00.000Z",
-      "web_thumbs": 0,
-      "web_plays": 2,
-      "web_videos": 0,
-      "positionBonus": 16,
-      "stats": {
-        "reactions": 0,
-        "comments": 0,
-        "thumbs": 0,
-        "plays": 2,
-        "videos": 0,
-        "raw_points": 41,
-        "penalty_base": 41,
-        "multiplier": 1.14,
-        "is_newcomer": false,
-        "effective_age": 21.1
-      },
-      "previous_rank": 19,
-      "score": 433.5,
-      "rank": 23
     },
     {
       "id": "spotify-0Y65fZFvhEgXYYAtZAcEbg",
@@ -696,7 +666,7 @@
       "web_thumbs": 0,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 9,
+      "positionBonus": 11,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -707,10 +677,40 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 20,
-      "score": 425.5,
+      "previous_rank": 24,
+      "score": 413,
+      "rank": 23
+    },
+    {
+      "id": "spotify-13O74YOdYnXC63WotSDLkw",
+      "song_title": "Rony Rex, Alien - BDSM",
+      "author": "Rony Rex, Alien",
+      "author_avatar": "https://i.scdn.co/image/ab67616d0000b2736bd9404efa8cd0196edde882",
+      "message_text": "",
+      "audio_type": "spotify_link",
+      "audio_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "discord_url": "https://open.spotify.com/track/13O74YOdYnXC63WotSDLkw",
+      "posted_at": "2026-12-11T00:00:00.000Z",
+      "web_thumbs": 3,
+      "web_plays": 11,
+      "web_videos": 3,
+      "positionBonus": 8,
+      "stats": {
+        "reactions": 0,
+        "comments": 0,
+        "thumbs": 3,
+        "plays": 11,
+        "videos": 3,
+        "raw_points": 438.5,
+        "penalty_base": 438.5,
+        "multiplier": 2.46,
+        "is_newcomer": false,
+        "effective_age": 22.1
+      },
+      "previous_rank": 19,
+      "score": 412.7,
       "rank": 24
     },
     {
@@ -726,7 +726,7 @@
       "web_thumbs": 0,
       "web_plays": 2,
       "web_videos": 0,
-      "positionBonus": 8,
+      "positionBonus": 9,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -737,10 +737,10 @@
         "penalty_base": 41,
         "multiplier": 1.14,
         "is_newcomer": false,
-        "effective_age": 21.1
+        "effective_age": 22.1
       },
-      "previous_rank": 22,
-      "score": 425.5,
+      "previous_rank": 25,
+      "score": 411.2,
       "rank": 25
     },
     {
@@ -766,10 +766,10 @@
         "penalty_base": 279,
         "multiplier": 1.93,
         "is_newcomer": false,
-        "effective_age": 21.3
+        "effective_age": 22.3
       },
       "previous_rank": 26,
-      "score": 423.5,
+      "score": 397.4,
       "rank": 26
     },
     {
@@ -796,10 +796,10 @@
         "penalty_base": 60,
         "multiplier": 1.2,
         "is_newcomer": false,
-        "effective_age": 23.1
+        "effective_age": 24.1
       },
       "previous_rank": 27,
-      "score": 393.1,
+      "score": 376.9,
       "rank": 27
     },
     {
@@ -826,10 +826,10 @@
         "penalty_base": 93,
         "multiplier": 1.31,
         "is_newcomer": false,
-        "effective_age": 23.1
+        "effective_age": 24.1
       },
       "previous_rank": 28,
-      "score": 389.8,
+      "score": 372.1,
       "rank": 28
     },
     {
@@ -856,10 +856,10 @@
         "penalty_base": 20.5,
         "multiplier": 1.07,
         "is_newcomer": false,
-        "effective_age": 28.1
+        "effective_age": 29.1
       },
       "previous_rank": 29,
-      "score": 332.5,
+      "score": 318.1,
       "rank": 29
     },
     {
@@ -875,7 +875,7 @@
       "web_thumbs": 1,
       "web_plays": 1,
       "web_videos": 0,
-      "positionBonus": 2,
+      "positionBonus": 1,
       "stats": {
         "reactions": 0,
         "comments": 0,
@@ -886,10 +886,10 @@
         "penalty_base": 31.5,
         "multiplier": 1.1,
         "is_newcomer": false,
-        "effective_age": 28.1
+        "effective_age": 29.1
       },
-      "previous_rank": null,
-      "score": 314.6,
+      "previous_rank": 30,
+      "score": 298.7,
       "rank": 30
     }
   ]
